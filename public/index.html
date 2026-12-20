@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ko" data-lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="meta.title">당신의 순위는? — 연봉·자산 10티어 &amp; 결혼 등급 측정기</title>
+  <meta name="description" content="내 연봉·순자산이 같은 나이대에서 상위 몇 %인지 10단계 티어로 알려주는 무료 도구. 결혼 시장 신랑·신부 1~10등급(S+~D) 재미 지수도 함께! 입력값은 브라우저에서만 계산되고 서버로 보내지 않아요. 결과 카드 PNG 저장·공유 가능." data-i18n-attr="content:meta.desc">
+  <meta name="keywords" content="당신의 순위는, 연봉 순위, 자산 순위, 10티어, 수저 테스트, 결혼 등급, 결혼 시장 등급, 연봉 상위 몇 프로, 순자산 상위, 가계금융복지조사, 국세청 근로소득 백분위" data-i18n-attr="content:meta.keywords">
+  <meta name="robots" content="index,follow">
+  <meta name="google-adsense-account" content="ca-pub-3132562341790872">
+  <meta name="theme-color" content="#1d3557">
+  <link rel="canonical" href="https://grade.1yeol.com/">
+  <link rel="alternate" hreflang="ko" href="https://grade.1yeol.com/">
+  <link rel="alternate" hreflang="en" href="https://grade.1yeol.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://grade.1yeol.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="당신의 순위는?" data-i18n-attr="content:meta.siteName">
+  <meta property="og:title" content="당신의 순위는? — 연봉·자산 10티어 &amp; 결혼 등급 측정기" data-i18n-attr="content:meta.ogTitle">
+  <meta property="og:description" content="내 연봉·순자산은 같은 나이대 상위 몇 %일까? 10단계 티어와 결혼 시장 등급(S+~D)을 무료로 측정하고 결과 카드로 공유해 보세요." data-i18n-attr="content:meta.ogDesc">
+  <meta property="og:url" content="https://grade.1yeol.com/">
+  <meta property="og:locale" content="ko_KR" data-i18n-attr="content:meta.ogLocale">
+  <meta property="og:image" content="https://grade.1yeol.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="당신의 순위는? — 연봉·자산 10티어 &amp; 결혼 등급 측정기" data-i18n-attr="content:meta.ogImageAlt">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="당신의 순위는? — 연봉·자산 10티어 &amp; 결혼 등급 측정기" data-i18n-attr="content:meta.twTitle">
+  <meta name="twitter:description" content="내 연봉·순자산은 또래 상위 몇 %? 결혼 시장 등급은? 무료로 측정하고 PNG 카드로 공유해 보세요." data-i18n-attr="content:meta.twDesc">
+  <meta name="twitter:image" content="https://grade.1yeol.com/og-image.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231d3557'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23ffd76a'%3E%F0%9F%91%91%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <!-- 애드센스 로더 (grade.1yeol.com 전용 3슬롯 4351300082 / 1729006176 / 5476679496) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3132562341790872" crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://grade.1yeol.com/#app",
+      "name": "당신의 순위는?",
+      "alternateName": "당신의 순위는? — 연봉·자산 10티어 & 결혼 등급 측정기",
+      "url": "https://grade.1yeol.com/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript 지원 브라우저",
+      "description": "내 연봉·순자산이 같은 나이대에서 상위 몇 %인지 10단계 티어로 알려주는 무료 도구. 결혼 시장 신랑·신부 1~10등급(S+~D) 재미 지수도 함께! 입력값은 브라우저에서만 계산되고 서버로 보내지 않아요. 결과 카드 PNG 저장·공유 가능.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "내 연봉·자산 10티어 측정",
+        "결혼 시장 신랑·신부 등급 측정",
+        "결과 카드 PNG 저장",
+        "공유 링크로 친구와 비교"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "1yeol.com",
+        "url": "https://1yeol.com"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://grade.1yeol.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "측정 결과는 무료인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 로그인 없이 무료로 연봉·자산 10티어와 결혼 시장 등급을 측정하고 결과 카드 PNG도 저장할 수 있어요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 연봉·자산 정보는 서버에 저장되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 연봉·순자산·키 같은 입력값은 브라우저 메모리에서만 계산되고 서버로 전송되거나 저장되지 않아요. 서버에는 탭 종류, 티어(1~10), 연령대, 시각만 익명 통계로 쌓여요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "티어와 등급은 어떤 기준인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "연봉은 국세청 근로소득 백분위(2024년 귀속), 자산은 국가데이터처 「2026년 가계금융복지조사」의 연령대별 순자산 분포를 근거로 계산한 참고용 추정치예요. 결혼 시장 등급은 경제력·주거·연령/안정성·라이프 4개 항목을 유쾌하게 각색한 재미·자기점검용 지수예요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "결과가 낮게 나왔는데 괜찮나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 측정기는 재미와 자기점검을 위한 도구예요. 사람의 가치를 등급으로 평가하는 것이 아니며, 보완 포인트를 참고해 한 걸음씩 쌓아가면 충분해요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "친구와 비교하려면 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "결과 화면의 '링크 복사'로 공유 링크를 보내면 입력값 없이 티어·등급 요약만 담겨요. 친구가 링크를 열면 서로의 결과를 나란히 비교할 수 있어요."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="당신의 순위는? 홈" data-i18n-attr="aria-label:brand.homeAria">
+        <span class="brand-mark" aria-hidden="true">👑</span>
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">당신의 순위는?</span>
+          <span class="brand-sub" data-i18n="brand.sub">연봉·자산 10티어 &amp; 결혼 등급 측정기</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="주요 메뉴" data-i18n-attr="aria-label:a11y.mainNav">
+        <a class="nav-link" href="#tab-anchor" data-i18n="nav.measure">측정하기</a>
+        <a class="nav-link" href="/privacy" data-i18n="nav.privacy">개인정보처리방침</a>
+        <div class="lang-switch" role="group" aria-label="언어 선택" data-i18n-attr="aria-label:a11y.langSwitch">
+          <a class="lang-btn is-on" href="/" data-lang="ko">KR</a>
+          <a class="lang-btn" href="/en/" data-lang="en">EN</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 애드센스 슬롯 1: 상단 디스플레이 -->
+  <section class="ad-slot ad-top" data-slot="top" aria-label="광고" data-i18n-attr="aria-label:a11y.ad">
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3132562341790872" data-ad-slot="4351300082" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <span class="ad-placeholder" data-i18n="ad.top">AD · 상단 디스플레이</span>
+  </section>
+
+  <main class="main-wrap" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="hero-kicker" data-i18n="hero.kicker">💼 연봉·자산 10티어 &nbsp;·&nbsp; 💍 결혼 등급 측정기</p>
+      <h1 id="hero-title" data-i18n="hero.title">당신의 순위는<span class="hl">?</span></h1>
+      <p class="hero-sub" data-i18n="hero.sub">내 연봉·순자산은 같은 나이대에서 <b>상위 몇 %</b>일까요?<br>통계청·국세청 공개 통계를 기준으로 <b>10단계 티어</b>와 <b>결혼 시장 등급(S+~D)</b>을 재미있게 확인해 보세요.</p>
+      <div class="hero-chips">
+        <span class="chip" data-i18n="hero.chip1">🔒 입력값 서버 전송 0%</span>
+        <span class="chip" data-i18n="hero.chip2">🧮 브라우저에서만 계산</span>
+        <span class="chip" data-i18n="hero.chip3">🖼️ 결과 카드 PNG 저장</span>
+        <span class="chip" data-i18n="hero.chip4">🤝 친구와 비교하기</span>
+      </div>
+      <p class="hero-stats"><span data-i18n="hero.statsPrefix">지금까지</span> <b id="hero-count">0</b><span data-i18n="hero.statsSuffix">명이 익명 참여했어요</span></p>
+      <p class="stats-note" id="stats-note" hidden></p>
+    </section>
+
+    <!-- 공유 링크로 들어온 결과(입력값 미노출 · 요약만) -->
+    <section id="shared-view" class="shared-view" hidden aria-live="polite"></section>
+
+    <section id="app-section">
+      <div class="tab-anchor" id="tab-anchor"></div>
+      <div class="tabbar" role="tablist" aria-label="측정기 선택" data-i18n-attr="aria-label:a11y.tablist">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="wealth" id="tab-wealth">
+          <span class="tab-emoji">💼</span>
+          <span class="tab-text"><b data-i18n="tab.wealth.title">내 연봉·자산 10티어</b><small data-i18n="tab.wealth.sub">또래 상위 몇 %? 10단계 티어</small></span>
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="marriage" id="tab-marriage">
+          <span class="tab-emoji">💍</span>
+          <span class="tab-text"><b data-i18n="tab.marriage.title">결혼 시장 등급 측정기</b><small data-i18n="tab.marriage.sub">신랑·신부 1~10등급 (S+~D)</small></span>
+        </button>
+      </div>
+
+      <!-- ═══════════ 탭 1 · 내 연봉·자산 10티어 ═══════════ -->
+      <div class="tab-panel" data-panel="wealth" id="panel-wealth" role="tabpanel" aria-labelledby="tab-wealth">
+        <form class="form-card" id="wealth-form-card" novalidate>
+          <h2 class="card-title" data-i18n="wf.title">💼 내 연봉·자산 10티어</h2>
+          <p class="card-sub" data-i18n="wf.sub">나이대·연봉·순자산·가구 형태를 넣으면 같은 연령대에서 상위 몇 %인지 10단계 티어로 알려줘요.</p>
+
+          <div class="field">
+            <label class="field-label" for="w-age" data-i18n="wf.age">나이대</label>
+            <select id="w-age" name="w-age" class="input" autocomplete="off">
+              <option value="20s" data-i18n="age.20s">20대 (20~29세)</option>
+              <option value="30s" selected data-i18n="age.30s">30대 (30~39세)</option>
+              <option value="40s" data-i18n="age.40s">40대 (40~49세)</option>
+              <option value="50s" data-i18n="age.50s">50대 (50~59세)</option>
+              <option value="60s" data-i18n="age.60s">60대 이상 (60세+)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <div class="field-head">
+              <label class="field-label" for="w-salary" id="w-salary-label" data-i18n="wf.salary">세전 연봉 (만원)</label>
+              <div class="mode-toggle" data-for="wealth" data-target="#w-salary" data-label="#w-salary-label" role="group" aria-label="연봉/월급 입력 단위" data-i18n-attr="aria-label:a11y.modeToggle">
+                <button type="button" class="active" data-mode="annual" aria-pressed="true" data-i18n="wf.modeAnnual">연봉</button>
+                <button type="button" data-mode="monthly" aria-pressed="false" data-i18n="wf.modeMonthly">월급</button>
+              </div>
+            </div>
+            <input type="text" inputmode="decimal" id="w-salary" name="w-salary" class="input" placeholder="예: 4000" autocomplete="off" data-i18n-attr="placeholder:wf.salaryPlaceholder">
+            <p class="field-hint" data-i18n="wf.salaryHint">월급으로 바꾸면 월 × 12로 자동 환산해요. 비과세 제외 세전 기준.</p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="w-worth" data-i18n="wf.worth">순자산 (만원)</label>
+            <input type="text" inputmode="decimal" id="w-worth" name="w-worth" class="input" placeholder="예: 15000 (자산 − 부채)" autocomplete="off" data-i18n-attr="placeholder:wf.worthPlaceholder">
+            <p class="field-hint" data-i18n="wf.worthHint">집·예금·주식·전세보증금 등 자산에서 대출 등 부채를 뺀 금액. 빚이 더 많으면 -를 붙여요.</p>
+          </div>
+
+          <div class="field">
+            <span class="field-label" data-i18n="wf.household">가구 형태</span>
+            <div class="radio-row">
+              <label class="radio-pill"><input type="radio" name="w-household" value="single" checked><span data-i18n="wf.hhSingle">1인 가구</span></label>
+              <label class="radio-pill"><input type="radio" name="w-household" value="dual"><span data-i18n="wf.hhDual">맞벌이 (부부 합산)</span></label>
+            </div>
+            <p class="field-hint" data-i18n="wf.hhHint">1인 가구는 개인 연봉·1인 가구 자산 분포, 맞벌이는 부부 합산 연봉·2인 가구 자산 분포와 비교해요.</p>
+          </div>
+
+          <p class="error-msg" id="wealth-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-lg" id="wealth-submit" data-i18n="wf.submit">내 티어 확인하기 →</button>
+          <p class="privacy-inline" data-i18n="wf.privacy">🔒 입력한 금액은 브라우저 메모리에서만 계산되고 서버로 전송되지 않아요.</p>
+        </form>
+
+        <section class="result-wrap" id="wealth-result" hidden aria-label="연봉·자산 10티어 결과" data-i18n-attr="aria-label:a11y.resultWealth">
+          <article class="result-hero" id="wr-hero">
+            <div class="result-emoji" id="wr-emoji" aria-hidden="true">💎</div>
+            <p class="result-badge" id="wr-tier-badge" data-i18n="wr.badgePlaceholder">7 / 10 티어</p>
+            <h2 class="result-name" id="wr-tier-name" data-i18n="wr.namePlaceholder">에메랄드 수저</h2>
+            <p class="result-topline" id="wr-topline"></p>
+            <p class="result-desc" id="wr-tier-desc"></p>
+            <div class="metric-row">
+              <div class="metric"><span class="metric-label" data-i18n="wr.metricIncome">세전 연봉</span><b class="metric-val" id="wr-income-top">-</b></div>
+              <div class="metric"><span class="metric-label" data-i18n="wr.metricWealth">순자산</span><b class="metric-val" id="wr-wealth-top">-</b></div>
+              <div class="metric"><span class="metric-label" data-i18n="wr.metricCombined">종합 순위</span><b class="metric-val" id="wr-combined-top">-</b></div>
+            </div>
+          </article>
+
+          <section class="block" id="wr-balance" data-balance="balanced" aria-labelledby="wr-balance-h">
+            <h3 id="wr-balance-h" data-i18n="wr.balanceH">⚖️ 소득 vs 자산 균형 진단</h3>
+            <p class="balance-title" id="wr-balance-title"></p>
+            <p class="balance-msg" id="wr-balance-msg"></p>
+            <p class="balance-tip" id="wr-balance-tip"></p>
+          </section>
+
+          <section class="block" aria-labelledby="wr-compare-h">
+            <h3 id="wr-compare-h" data-i18n="wr.compareH">📊 같은 나이대 평균 비교</h3>
+            <div id="wr-compare"></div>
+            <p class="compare-note" id="wr-compare-note"></p>
+          </section>
+
+          <section class="block" aria-labelledby="wr-dist-h">
+            <h3 id="wr-dist-h"><span data-i18n="wr.distH">📈 참여자 티어 분포</span> <small>(<span class="dist-total" data-tab="wealth">0</span><span data-i18n="wr.distUnit">명</span>)</small></h3>
+            <div class="dist-chart" data-tab="wealth" aria-hidden="true"></div>
+            <p class="dist-note" data-tab="wealth"></p>
+          </section>
+
+          <div class="share-row">
+            <button type="button" class="btn btn-primary" id="wr-save-png" data-i18n="wr.save">결과 카드 PNG 저장</button>
+            <button type="button" class="btn btn-ghost" id="wr-copy-link" data-i18n="wr.copy">링크 복사 · 친구와 비교</button>
+            <button type="button" class="btn btn-ghost" id="wr-retry" data-i18n="wr.retry">다시 측정</button>
+          </div>
+          <p class="share-url-line"><span data-i18n="wr.shareLabel">공유 링크(입력값 없음): </span><code id="wr-share-url"></code></p>
+          <p class="result-stats-note" aria-live="polite"></p>
+          <p class="disclaimer" data-i18n="wr.disclaimer">참고용 추정치예요. 연봉은 비과세 제외 세전 총급여 기준(국세청 2024년 귀속 근로소득 백분위·연령별 평균으로 스케일한 추정), 자산은 가구 단위 순자산(국가데이터처 「2026년 가계금융복지조사」·2026-03-31 기준)을 연령대 중앙값으로 스케일한 추정이에요.</p>
+        </section>
+      </div>
+
+      <!-- ═══════════ 탭 2 · 결혼 시장 등급 측정기 ═══════════ -->
+      <div class="tab-panel" data-panel="marriage" id="panel-marriage" role="tabpanel" aria-labelledby="tab-marriage" hidden>
+        <form class="form-card" id="marriage-form-card" novalidate>
+          <h2 class="card-title" data-i18n="mf.title">💍 결혼 시장 신랑·신부 등급 측정기</h2>
+          <p class="card-sub" data-i18n="mf.sub">경제력·주거·연령/안정성·라이프 4개 항목으로 1~10등급(S+~D)을 계산해요. <b>재미·자기점검용</b> 지수예요.</p>
+
+          <div class="grid-2">
+            <div class="field">
+              <span class="field-label" data-i18n="mf.gender">성별</span>
+              <div class="radio-row">
+                <label class="radio-pill"><input type="radio" name="m-gender" value="M"><span data-i18n="mf.groom">신랑 (남성)</span></label>
+                <label class="radio-pill"><input type="radio" name="m-gender" value="F"><span data-i18n="mf.bride">신부 (여성)</span></label>
+              </div>
+            </div>
+            <div class="field">
+              <label class="field-label" for="m-age" data-i18n="mf.age">나이 (세)</label>
+              <input type="text" inputmode="numeric" id="m-age" name="m-age" class="input" placeholder="예: 32" autocomplete="off" data-i18n-attr="placeholder:mf.agePlaceholder">
+            </div>
+          </div>
+
+          <div class="field">
+            <div class="field-head">
+              <label class="field-label" for="m-salary" id="m-salary-label" data-i18n="mf.salary">세전 연봉 (만원)</label>
+              <div class="mode-toggle" data-for="marriage" data-target="#m-salary" data-label="#m-salary-label" role="group" aria-label="연봉/월급 입력 단위" data-i18n-attr="aria-label:a11y.modeToggle">
+                <button type="button" class="active" data-mode="annual" aria-pressed="true" data-i18n="wf.modeAnnual">연봉</button>
+                <button type="button" data-mode="monthly" aria-pressed="false" data-i18n="wf.modeMonthly">월급</button>
+              </div>
+            </div>
+            <input type="text" inputmode="decimal" id="m-salary" name="m-salary" class="input" placeholder="예: 4500" autocomplete="off" data-i18n-attr="placeholder:mf.salaryPlaceholder">
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label class="field-label" for="m-worth" data-i18n="mf.worth">순자산 (만원)</label>
+              <input type="text" inputmode="decimal" id="m-worth" name="m-worth" class="input" placeholder="예: 12000" autocomplete="off" data-i18n-attr="placeholder:mf.worthPlaceholder">
+            </div>
+            <div class="field">
+              <label class="field-label" for="m-height" data-i18n="mf.height">키 (cm)</label>
+              <input type="text" inputmode="numeric" id="m-height" name="m-height" class="input" placeholder="예: 175" autocomplete="off" data-i18n-attr="placeholder:mf.heightPlaceholder">
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="field">
+              <label class="field-label" for="m-housing" data-i18n="mf.housing">주거 형태</label>
+              <select id="m-housing" name="m-housing" class="input">
+                <option value="" selected disabled data-i18n="mf.housingPlaceholder">선택해 주세요</option>
+                <option value="own" data-i18n="mf.housingOwn">자가</option>
+                <option value="jeonse" data-i18n="mf.housingJeonse">전세</option>
+                <option value="monthly" data-i18n="mf.housingMonthly">월세</option>
+                <option value="parents" data-i18n="mf.housingParents">부모님과 함께</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="field-label" for="m-job" data-i18n="mf.job">직군 / 안정성</label>
+              <select id="m-job" name="m-job" class="input">
+                <option value="" selected disabled data-i18n="mf.jobPlaceholder">선택해 주세요</option>
+                <option value="public" data-i18n="mf.jobPublic">공무원·교사·공기업</option>
+                <option value="big" data-i18n="mf.jobBig">대기업·전문직</option>
+                <option value="mid" data-i18n="mf.jobMid">중견기업·일반직</option>
+                <option value="sme" data-i18n="mf.jobSme">중소기업</option>
+                <option value="biz" data-i18n="mf.jobBiz">자영업·프리랜서</option>
+                <option value="prep" data-i18n="mf.jobPrep">학생·취업준비</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label" data-i18n="mf.life">라이프스타일 / 자기관리 (해당하는 항목 체크)</span>
+            <div class="check-grid">
+              <label class="check-pill"><input type="checkbox" name="m-life" value="exercise"><span data-i18n="mf.lifeExercise">규칙적인 운동 (주 3회 이상)</span></label>
+              <label class="check-pill"><input type="checkbox" name="m-life" value="care"><span data-i18n="mf.lifeCare">피부·패션 등 자기관리</span></label>
+              <label class="check-pill"><input type="checkbox" name="m-life" value="nosmoke"><span data-i18n="mf.lifeNosmoke">흡연 안 함</span></label>
+              <label class="check-pill"><input type="checkbox" name="m-life" value="drink"><span data-i18n="mf.lifeDrink">음주는 절제해서 (주 2회 이하)</span></label>
+              <label class="check-pill"><input type="checkbox" name="m-life" value="cooking"><span data-i18n="mf.lifeCooking">요리·집안일 기본은 해요</span></label>
+            </div>
+            <p class="field-hint" data-i18n="mf.heightHint">키는 라이프 항목의 가점(최대 5점)으로만 반영돼요. 절대적 기준이 아니에요.</p>
+          </div>
+
+          <p class="error-msg" id="marriage-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary btn-lg" id="marriage-submit" data-i18n="mf.submit">내 등급 확인하기 →</button>
+          <p class="privacy-inline" data-i18n="mf.privacy">🔒 입력값은 브라우저에서만 계산 · 서버에는 탭·등급·연령대만 익명 통계로 쌓여요.</p>
+        </form>
+
+        <section class="result-wrap" id="marriage-result" hidden aria-label="결혼 시장 등급 결과" data-i18n-attr="aria-label:a11y.resultMarriage">
+          <article class="result-hero result-hero-marriage">
+            <p class="result-badge" id="mr-gender" data-i18n="mr.groomLabel">신랑 (남성)</p>
+            <div class="grade-code" id="mr-grade-code">A</div>
+            <p class="result-badge" id="mr-grade-num" data-i18n="mr.badgePlaceholder">7 / 10 등급</p>
+            <h2 class="result-name" id="mr-total" data-i18n="mr.totalPlaceholder">70점</h2>
+            <p class="result-desc" id="mr-grade-desc"></p>
+          </article>
+
+          <section class="block" aria-labelledby="mr-bars-h">
+            <h3 id="mr-bars-h" data-i18n="mr.barsH">📊 항목별 점수</h3>
+            <div id="mr-bars"></div>
+          </section>
+
+          <section class="block" aria-labelledby="mr-strengths-h">
+            <h3 id="mr-strengths-h" data-i18n="mr.strengthsH">🌟 강점 TOP 2</h3>
+            <ul class="point-list strength-list" id="mr-strengths"></ul>
+          </section>
+
+          <section class="block" aria-labelledby="mr-improve-h">
+            <h3 id="mr-improve-h" data-i18n="mr.improveH">🛠️ 보완 포인트</h3>
+            <ul class="point-list improve-list" id="mr-improvements"></ul>
+          </section>
+
+          <p class="mr-meta" id="mr-meta"></p>
+
+          <section class="block" aria-labelledby="mr-dist-h">
+            <h3 id="mr-dist-h"><span data-i18n="mr.distH">📈 참여자 등급 분포</span> <small>(<span class="dist-total" data-tab="marriage">0</span><span data-i18n="wr.distUnit">명</span>)</small></h3>
+            <div class="dist-chart" data-tab="marriage" aria-hidden="true"></div>
+            <p class="dist-note" data-tab="marriage"></p>
+          </section>
+
+          <div class="share-row">
+            <button type="button" class="btn btn-primary" id="mr-save-png" data-i18n="wr.save">결과 카드 PNG 저장</button>
+            <button type="button" class="btn btn-ghost" id="mr-copy-link" data-i18n="wr.copy">링크 복사 · 친구와 비교</button>
+            <button type="button" class="btn btn-ghost" id="mr-retry" data-i18n="wr.retry">다시 측정</button>
+          </div>
+          <p class="share-url-line"><span data-i18n="wr.shareLabel">공유 링크(입력값 없음): </span><code id="mr-share-url"></code></p>
+          <p class="result-stats-note" aria-live="polite"></p>
+          <p class="disclaimer" data-i18n="mr.disclaimer">재미·자기점검용 지수예요. 사람의 가치를 등급으로 평가하는 것이 아니며, 경제력 35점·주거 15점·연령/안정성 25점·라이프 25점(자기관리 체크 20 + 키 가점 5) 합계 100점을 S+~D 10등급으로 나눠 보여줘요. 성별에 따른 차별 기준은 두지 않았어요.</p>
+        </section>
+      </div>
+
+      <!-- 애드센스 슬롯 2: 중간 인아티클 (결과가 열릴 때 <ins>가 복원·활성화됨) -->
+      <section class="ad-slot ad-mid" data-slot="mid" aria-label="광고" data-i18n-attr="aria-label:a11y.ad">
+        <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-3132562341790872" data-ad-slot="1729006176"></ins>
+        <span class="ad-placeholder" data-i18n="ad.mid">AD · 중간 인아티클</span>
+      </section>
+
+      <section class="services" aria-labelledby="services-h">
+        <h3 id="services-h" data-i18n="services.h">이어서 해볼 만한 1yeol.com 무료 도구</h3>
+        <div class="services-grid">
+          <a class="service-card" href="https://salary.1yeol.com" target="_blank" rel="noopener">
+            <span class="service-emoji" aria-hidden="true">💰</span>
+            <strong data-i18n="svc.salary.name">연봉 실수령액 계산기</strong>
+            <span data-i18n="svc.salary.desc">연봉·퇴직금·실업급여 3초 계산</span>
+          </a>
+          <a class="service-card" href="https://tax.1yeol.com" target="_blank" rel="noopener">
+            <span class="service-emoji" aria-hidden="true">🧾</span>
+            <strong data-i18n="svc.tax.name">연말정산 계산기</strong>
+            <span data-i18n="svc.tax.desc">환급액·카드 황금비율 바로 확인</span>
+          </a>
+          <a class="service-card" href="https://type.1yeol.com" target="_blank" rel="noopener">
+            <span class="service-emoji" aria-hidden="true">⚖️</span>
+            <strong data-i18n="svc.type.name">현실 밸런스 테스트</strong>
+            <span data-i18n="svc.type.desc">10문항으로 보는 내 현실 캐릭터</span>
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <section class="info-section" aria-labelledby="about-h">
+      <h2 id="about-h" data-i18n="info.h">이 측정기는 어떻게 계산하나요?</h2>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3 data-i18n="info.w_title">💼 연봉·자산 10티어</h3>
+          <p data-i18n="info.w_body">연봉(세전 총급여)은 국세청 「근로소득 백분위(천분위) 자료」 2024년 귀속의 전국 백분위를 연령대별 평균 총급여 격차로 스케일해 같은 나이대 상위 %를 구해요. 순자산은 국가데이터처·한국은행·금융감독원 「2026년 가계금융복지조사」(2026-03-31 기준)의 연령대별 순자산 중앙값과 가구원 수(1인/2인) 분포를 반영해요. 두 순위를 반반씩 합친 종합 상위 %로 10단계 티어를 정해요.</p>
+        </article>
+        <article class="info-card">
+          <h3 data-i18n="info.m_title">💍 결혼 시장 등급</h3>
+          <p data-i18n="info.m_body">결정사에서 흔히 보는 항목을 유쾌하게 각색한 재미·자기점검용 지수예요. 경제력 35점(연봉 순위 20 + 순자산 순위 15), 주거 15점, 연령·안정성 25점(나이 15 + 직군 10), 라이프 25점(자기관리 체크 5개×4 + 키 가점 최대 5)을 합산해 1~10등급(S+~D)으로 보여줘요. 성별에 따른 차별 기준은 두지 않았어요.</p>
+        </article>
+        <article class="info-card">
+          <h3 data-i18n="info.p_title">🔒 개인정보 보호</h3>
+          <p data-i18n="info.p_body">연봉·순자산·키 같은 입력값은 100% 브라우저 메모리에서 계산하고 서버로 보내지 않아요. 서버(Cloudflare D1)에는 탭 종류, 티어(1~10), 연령대, 시각만 익명 통계로 쌓여 참여자 분포에 쓰여요. 공유 링크에도 입력값이 아니라 티어·등급 요약만 담겨요.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h" data-i18n="faq.h">자주 묻는 질문</h2>
+      <details>
+        <summary data-i18n="faq.q1">측정 결과는 무료인가요?</summary>
+        <p data-i18n="faq.a1">네. 로그인 없이 무료로 연봉·자산 10티어와 결혼 시장 등급을 측정하고 결과 카드 PNG도 저장할 수 있어요.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q2">입력한 연봉·자산 정보는 서버에 저장되나요?</summary>
+        <p data-i18n="faq.a2">아니요. 연봉·순자산·키 같은 입력값은 브라우저 메모리에서만 계산되고 서버로 전송되거나 저장되지 않아요. 서버에는 탭 종류, 티어(1~10), 연령대, 시각만 익명 통계로 쌓여요.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q3">티어와 등급은 어떤 기준인가요?</summary>
+        <p data-i18n="faq.a3">연봉은 국세청 근로소득 백분위(2024년 귀속), 자산은 국가데이터처 「2026년 가계금융복지조사」의 연령대별 순자산 분포를 근거로 계산한 참고용 추정치예요. 결혼 시장 등급은 경제력·주거·연령/안정성·라이프 4개 항목을 유쾌하게 각색한 재미·자기점검용 지수예요.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q4">결과가 낮게 나왔는데 괜찮나요?</summary>
+        <p data-i18n="faq.a4">이 측정기는 재미와 자기점검을 위한 도구예요. 사람의 가치를 등급으로 평가하는 것이 아니며, 보완 포인트를 참고해 한 걸음씩 쌓아가면 충분해요.</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q5">친구와 비교하려면 어떻게 하나요?</summary>
+        <p data-i18n="faq.a5">결과 화면의 '링크 복사'로 공유 링크를 보내면 입력값 없이 티어·등급 요약만 담겨요. 친구가 링크를 열면 서로의 결과를 나란히 비교할 수 있어요.</p>
+      </details>
+      <p class="info-source" data-i18n="info.source">통계 출처: 국가데이터처·한국은행·금융감독원 「2026년 가계금융복지조사」(2026-12-03 공표) · 국세청 「근로소득 백분위(천분위) 자료」 2024년 귀속 · 국세통계연보 2025. 이 사이트의 결과는 공개 통계를 바탕으로 한 참고용 추정치이며 법적·재무적 판단의 근거가 아닙니다.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- 애드센스 슬롯 3: 하단 멀티플렉스 -->
+    <section class="ad-slot ad-bottom" data-slot="bottom" aria-label="광고" data-i18n-attr="aria-label:a11y.ad">
+      <ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed" data-ad-client="ca-pub-3132562341790872" data-ad-slot="5476679496"></ins>
+      <span class="ad-placeholder" data-i18n="ad.bottom">AD · 하단 멀티플렉스</span>
+    </section>
+    <div class="footer-inner">
+      <nav class="footer-nav" aria-label="사이트 안내" data-i18n-attr="aria-label:a11y.footerNav">
+        <a href="/" data-i18n="footer.rank">당신의 순위는?</a>
+        <a href="https://salary.1yeol.com" data-i18n="footer.salary">연봉 실수령액</a>
+        <a href="https://tax.1yeol.com" data-i18n="footer.tax">연말정산</a>
+        <a href="https://type.1yeol.com" data-i18n="footer.type">현실 밸런스 테스트</a>
+        <a href="/privacy" data-i18n="footer.privacy">개인정보처리방침</a>
+      </nav>
+      <p class="footer-copy" data-i18n="footer.copy">© 2026 grade.1yeol.com · 당신의 순위는? — 연봉·자산 10티어 &amp; 결혼 등급 측정기 · 익명 통계만 집계합니다</p>
+    </div>
+  </footer>
+
+  <canvas id="result-canvas" width="1080" height="1350" hidden></canvas>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/data.js"></script>
+  <script src="/i18n.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

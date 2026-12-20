@@ -1,0 +1,1544 @@
+{
+  "site": {
+    "name": "당신의 순위는?",
+    "subtitle": "연봉·자산 10티어 & 결혼 등급 측정기",
+    "url": "https://grade.1yeol.com",
+    "locale": "ko_KR",
+    "publisher": "1yeol.com",
+    "description": "내 연봉·순자산이 같은 나이대에서 상위 몇 %인지, 10단계 티어로 알려주는 무료 자기점검 도구. 결혼 시장 신랑·신부 1~10등급(S+~D) 재미 지수도 함께 측정해요. 입력값은 브라우저에서만 계산되고 서버로 보내지 않아요.",
+    "name_en": "What's Your Rank?",
+    "subtitle_en": "Income, Net Worth & Dating/Marriage Tier Check",
+    "description_en": "Find out what percentile your income and net worth are in for your age group, get a 10-tier rank, and check your fun dating/marriage market grade (S+ to D). Free, no login — your numbers are calculated only in your browser and never sent to a server. Save a PNG result card and compare with friends."
+  },
+  "adsense": {
+    "enabled": true,
+    "client": "ca-pub-3132562341790872",
+    "slots": {
+      "top": "4351300082",
+      "mid": "1729006176",
+      "bottom": "5476679496"
+    }
+  },
+  "tabs": {
+    "wealth": {
+      "label": "내 연봉·자산 10티어",
+      "emoji": "💼"
+    },
+    "marriage": {
+      "label": "결혼 시장 등급 측정기",
+      "emoji": "💍"
+    }
+  },
+  "ageGroups": [
+    {
+      "key": "20s",
+      "label": "20대 (20~29세)",
+      "label_en": "20s (age 20–29)"
+    },
+    {
+      "key": "30s",
+      "label": "30대 (30~39세)",
+      "label_en": "30s (age 30–39)"
+    },
+    {
+      "key": "40s",
+      "label": "40대 (40~49세)",
+      "label_en": "40s (age 40–49)"
+    },
+    {
+      "key": "50s",
+      "label": "50대 (50~59세)",
+      "label_en": "50s (age 50–59)"
+    },
+    {
+      "key": "60s",
+      "label": "60대 이상 (60세+)",
+      "label_en": "60s+ (age 60+)"
+    }
+  ],
+  "households": [
+    {
+      "key": "single",
+      "label": "1인 가구",
+      "hint": "혼자 버는 개인 연봉·1인 가구 자산 기준",
+      "label_en": "Single",
+      "hint_en": "Your own income & single-person household benchmark"
+    },
+    {
+      "key": "dual",
+      "label": "맞벌이",
+      "hint": "부부 합산 연봉·2인 가구 자산 기준",
+      "label_en": "Dual income (combined)",
+      "hint_en": "Combined couple income & couple household benchmark"
+    }
+  ],
+  "stats": {
+    "asOf": "2026-12-03",
+    "income": {
+      "label": "국세청 근로소득 백분위 (2024년 귀속)",
+      "detail": "국세청 「근로소득 백분위(천분위) 자료」 2024년 귀속(신고 2,107.8만 명). 연령대별 분포는 국세청 국세통계연보 2025의 연령대별 평균 총급여 격차로 스케일을 맞춘 추정치입니다.",
+      "national": {
+        "average": 4475,
+        "median": 3387,
+        "anchors": [
+          {
+            "p": 10,
+            "v": 730
+          },
+          {
+            "p": 20,
+            "v": 1541
+          },
+          {
+            "p": 30,
+            "v": 2348
+          },
+          {
+            "p": 40,
+            "v": 2825
+          },
+          {
+            "p": 50,
+            "v": 3387
+          },
+          {
+            "p": 60,
+            "v": 4061
+          },
+          {
+            "p": 70,
+            "v": 5005
+          },
+          {
+            "p": 80,
+            "v": 6443
+          },
+          {
+            "p": 90,
+            "v": 8943
+          },
+          {
+            "p": 95,
+            "v": 11560
+          },
+          {
+            "p": 99,
+            "v": 18643
+          },
+          {
+            "p": 99.9,
+            "v": 71918
+          }
+        ]
+      },
+      "byAge": {
+        "20s": {
+          "average": 2660,
+          "factor": 0.593
+        },
+        "30s": {
+          "average": 4466,
+          "factor": 0.995
+        },
+        "40s": {
+          "average": 5624,
+          "factor": 1.253
+        },
+        "50s": {
+          "average": 5606,
+          "factor": 1.249
+        },
+        "60s": {
+          "average": 3520,
+          "factor": 0.784
+        }
+      }
+    },
+    "wealth": {
+      "label": "가계금융복지조사 순자산 분포 (2026년)",
+      "detail": "국가데이터처·한국은행·금융감독원 「2026년 가계금융복지조사」(2026-12-03 공표, 자산·부채 2026-03-31 기준 · 가구 단위). 가구주 연령대별 중앙값을 기준으로 전국 분위 곡선을 스케일한 추정이며, 상위 10% 위 구간은 공표 경계값(P90) 위를 로그 곡선으로 이어 추정합니다.",
+      "overall": {
+        "average": 49799,
+        "median": 24260,
+        "anchors": [
+          {
+            "p": 10,
+            "v": 1280
+          },
+          {
+            "p": 20,
+            "v": 5333
+          },
+          {
+            "p": 30,
+            "v": 10598
+          },
+          {
+            "p": 40,
+            "v": 16595
+          },
+          {
+            "p": 50,
+            "v": 24260
+          },
+          {
+            "p": 60,
+            "v": 33868
+          },
+          {
+            "p": 70,
+            "v": 47900
+          },
+          {
+            "p": 80,
+            "v": 71600
+          },
+          {
+            "p": 90,
+            "v": 119500
+          }
+        ]
+      },
+      "tailAlpha": 1.32,
+      "byAge": {
+        "20s": {
+          "median": 4600,
+          "average": 8417
+        },
+        "30s": {
+          "median": 15460,
+          "average": 26785
+        },
+        "40s": {
+          "median": 29686,
+          "average": 52020
+        },
+        "50s": {
+          "median": 32320,
+          "average": 58848
+        },
+        "60s": {
+          "median": 25570,
+          "average": 55833
+        }
+      },
+      "households": {
+        "single": {
+          "median": 8100,
+          "average": 19601
+        },
+        "dual": {
+          "median": 29100,
+          "average": 54853
+        }
+      }
+    },
+    "householdIncome": {
+      "label": "가계금융복지조사 가구소득 분포 (2026년)",
+      "detail": "「2026년 가계금융복지조사」의 2025년 연간 가구소득(세전, 근로·사업·재산·이전소득 합계) 분위 경계값. 가구주 연령대별 중앙값으로 스케일한 추정이며, 상위 10% 위는 P90 위를 로그 곡선으로 이어 추정합니다.",
+      "average": 7587,
+      "median": 5831,
+      "anchors": [
+        {
+          "p": 10,
+          "v": 1548
+        },
+        {
+          "p": 20,
+          "v": 2556
+        },
+        {
+          "p": 30,
+          "v": 3612
+        },
+        {
+          "p": 40,
+          "v": 4668
+        },
+        {
+          "p": 50,
+          "v": 5831
+        },
+        {
+          "p": 60,
+          "v": 7215
+        },
+        {
+          "p": 70,
+          "v": 8861
+        },
+        {
+          "p": 80,
+          "v": 11141
+        },
+        {
+          "p": 90,
+          "v": 15028
+        }
+      ],
+      "tailAlpha": 1.32,
+      "byAge": {
+        "20s": {
+          "median": 4038,
+          "average": 4715
+        },
+        "30s": {
+          "median": 6246,
+          "average": 7437
+        },
+        "40s": {
+          "median": 7946,
+          "average": 9619
+        },
+        "50s": {
+          "median": 7993,
+          "average": 9852
+        },
+        "60s": {
+          "median": 4013,
+          "average": 5866
+        }
+      }
+    }
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "emoji": "🌱",
+      "name": "워밍업 씨앗 티어",
+      "topMax": 100,
+      "topLabel": "상위 90% 초과",
+      "desc": "지금은 워밍업 구간이에요. 첫 단추를 끼우기 좋은 출발선이니 부담 없이 한 걸음씩 시작해 봐요.",
+      "name_en": "Warm-up Seed Tier",
+      "desc_en": "A warm-up stage. It's a great starting line — take it one step at a time.",
+      "topLabel_en": "Above bottom 10%"
+    },
+    {
+      "tier": 2,
+      "emoji": "🪴",
+      "name": "스타트 씨앗 티어",
+      "topMax": 90,
+      "topLabel": "상위 90% 이내",
+      "desc": "스타트 라인에 올라선 씨앗 티어예요. 습관 하나만 바꿔도 금방 다음 티어가 보여요.",
+      "name_en": "Start Seed Tier",
+      "desc_en": "Top 90% — you're on the starting line. One small habit change can lift your tier.",
+      "topLabel_en": "Within top 90%"
+    },
+    {
+      "tier": 3,
+      "emoji": "🌿",
+      "name": "그린 새싹 티어",
+      "topMax": 75,
+      "topLabel": "상위 75% 이내",
+      "desc": "새싹이 올라오는 구간이에요. 소득과 저축의 방향을 잡으면 쑥쑥 자랄 수 있어요.",
+      "name_en": "Green Sprout Tier",
+      "desc_en": "Top 75% — a fresh sprout stage. Lock in your direction and you'll grow fast.",
+      "topLabel_en": "Within top 75%"
+    },
+    {
+      "tier": 4,
+      "emoji": "🥉",
+      "name": "브론즈 성실 수저",
+      "topMax": 60,
+      "topLabel": "상위 60% 이내",
+      "desc": "성실하게 한 걸음씩 쌓아가는 구간이에요. 꾸준함이 가장 큰 무기예요.",
+      "name_en": "Bronze Steady Tier",
+      "desc_en": "Top 60% — steadily building, one step at a time. Consistency is your superpower.",
+      "topLabel_en": "Within top 60%"
+    },
+    {
+      "tier": 5,
+      "emoji": "🥈",
+      "name": "실버 밸런스 수저",
+      "topMax": 40,
+      "topLabel": "상위 40% 이내",
+      "desc": "평균보다 살짝 앞선 균형형이에요. 소득과 자산의 균형을 잘 지키고 있어요.",
+      "name_en": "Silver Balance Tier",
+      "desc_en": "Top 40% — a balanced profile slightly ahead of the average.",
+      "topLabel_en": "Within top 40%"
+    },
+    {
+      "tier": 6,
+      "emoji": "💛",
+      "name": "골드 스마트 수저",
+      "topMax": 25,
+      "topLabel": "상위 25% 이내",
+      "desc": "또래 중상위권을 단단히 지켰어요. 스마트한 소비와 저축이 빛을 발하는 구간이에요.",
+      "name_en": "Gold Smart Tier",
+      "desc_en": "Top 25% — comfortably in the upper-middle. Smart saving and spending show.",
+      "topLabel_en": "Within top 25%"
+    },
+    {
+      "tier": 7,
+      "emoji": "💚",
+      "name": "에메랄드 수저",
+      "topMax": 15,
+      "topLabel": "상위 15% 이내",
+      "desc": "탄탄한 상위권이에요. 이 흐름을 유지하면 더 높은 티어도 충분히 보여요.",
+      "name_en": "Emerald Tier",
+      "desc_en": "Top 15% — a solid upper-tier position. Keep the momentum going.",
+      "topLabel_en": "Within top 15%"
+    },
+    {
+      "tier": 8,
+      "emoji": "💠",
+      "name": "사파이어 수저",
+      "topMax": 7,
+      "topLabel": "상위 7% 이내",
+      "desc": "또래 상위 7% 이내! 이미 상위권 러너예요.",
+      "name_en": "Sapphire Tier",
+      "desc_en": "Top 7% — you're already a front-runner in your age group.",
+      "topLabel_en": "Within top 7%"
+    },
+    {
+      "tier": 9,
+      "emoji": "💎",
+      "name": "다이아몬드 수저",
+      "topMax": 3,
+      "topLabel": "상위 3% 이내",
+      "desc": "상위 3% 이내의 반짝이는 경제력이에요. 또래에서 손꼽히는 자리예요.",
+      "name_en": "Diamond Tier",
+      "desc_en": "Top 3% — a sparkling financial standing among your peers.",
+      "topLabel_en": "Within top 3%"
+    },
+    {
+      "tier": 10,
+      "emoji": "👑",
+      "name": "로열 다이아 수저",
+      "topMax": 1,
+      "topLabel": "상위 1% 이내",
+      "desc": "동일 연령대 상위 1% 이내! 연봉과 자산 모두 최상위권의 로열 티어예요.",
+      "name_en": "Royal Diamond Tier",
+      "desc_en": "Top 1% in your age group! Income and net worth both in the very top league.",
+      "topLabel_en": "Within top 1%"
+    }
+  ],
+  "balance": {
+    "asset_light": {
+      "title": "소득 대비 자산은 성장 중!",
+      "msg": "연봉 순위보다 자산 순위가 뒤에 있어요. 버는 힘은 충분하니, 비상금·저축·투자로 차곡차곡 쌓으면 종합 티어가 쑥 올라갈 수 있어요.",
+      "tip": "월급날 자동이체 저축·연금저축·ISA처럼 먼저 떼어놓는 습관을 추천해요.",
+      "title_en": "Net worth is still catching up!",
+      "msg_en": "Your income rank is ahead of your net worth rank. Your earning power is there — build savings, an emergency fund and investments to climb the tier ladder.",
+      "tip_en": "Try auto-transferring savings on payday, or use tax-advantaged accounts."
+    },
+    "asset_strong": {
+      "title": "자산이 소득보다 든든한 타입",
+      "msg": "순자산 순위가 연봉 순위보다 앞서 있어요. 이미 쌓아둔 기반이 탄탄하니, 소득을 키우면 종합 순위가 더 올라갈 수 있어요.",
+      "tip": "경력 쌓기·이직·부수입 등으로 소득 파이프를 넓혀보세요.",
+      "title_en": "Net worth stronger than income",
+      "msg_en": "Your net worth rank is ahead of your income rank. You already have a solid base — growing your income can push your overall rank even higher.",
+      "tip_en": "Look for ways to grow income: skills, promotions, side projects."
+    },
+    "balanced": {
+      "title": "소득과 자산이 균형 잡힌 타입",
+      "msg": "연봉 순위와 자산 순위가 비슷하게 나란히 가고 있어요. 지금 흐름을 유지하면 안정적이에요.",
+      "tip": "소득이 오를 때 저축률도 같이 올리면 더 탄탄해져요.",
+      "title_en": "Income and net worth in balance",
+      "msg_en": "Your income rank and net worth rank are moving side by side. Keep up the current pace for stability.",
+      "tip_en": "When income rises, raise your savings rate along with it."
+    }
+  },
+  "marriage": {
+    "genders": [
+      {
+        "key": "M",
+        "label": "신랑 (남성)",
+        "label_en": "Groom (male)"
+      },
+      {
+        "key": "F",
+        "label": "신부 (여성)",
+        "label_en": "Bride (female)"
+      }
+    ],
+    "housing": [
+      {
+        "key": "own",
+        "label": "자가",
+        "score": 15,
+        "strength": "자가 보유는 주거 항목에서 가장 큰 배점이에요.",
+        "label_en": "Own home",
+        "strength_en": "Ownership is the highest-scoring housing option."
+      },
+      {
+        "key": "jeonse",
+        "label": "전세",
+        "score": 11,
+        "strength": "전세는 보증금이라는 자산 기반이 있는 주거 형태예요.",
+        "label_en": "Jeonse (deposit lease)",
+        "strength_en": "A deposit lease gives you an asset base in housing."
+      },
+      {
+        "key": "monthly",
+        "label": "월세",
+        "score": 6,
+        "strength": "월세는 고정 지출이 적어 유연하게 움직일 수 있어요.",
+        "label_en": "Monthly rent",
+        "strength_en": "Renting keeps your fixed costs flexible."
+      },
+      {
+        "key": "parents",
+        "label": "부모님과 함께",
+        "score": 4,
+        "strength": "부모님과 함께라면 저축 속도를 빠르게 올릴 수 있어요.",
+        "label_en": "With parents/family",
+        "strength_en": "Living with family lets you save faster."
+      }
+    ],
+    "jobs": [
+      {
+        "key": "public",
+        "label": "공무원·교사·공기업",
+        "score": 10,
+        "label_en": "Government · teacher · public sector"
+      },
+      {
+        "key": "big",
+        "label": "대기업·전문직",
+        "score": 9.5,
+        "label_en": "Big company · professional"
+      },
+      {
+        "key": "mid",
+        "label": "중견기업·일반직",
+        "score": 8,
+        "label_en": "Mid-size company · office"
+      },
+      {
+        "key": "sme",
+        "label": "중소기업",
+        "score": 6.5,
+        "label_en": "Small company"
+      },
+      {
+        "key": "biz",
+        "label": "자영업·프리랜서",
+        "score": 6,
+        "label_en": "Self-employed · freelance"
+      },
+      {
+        "key": "prep",
+        "label": "학생·취업준비",
+        "score": 3.5,
+        "label_en": "Student · job seeking"
+      }
+    ],
+    "lifestyle": [
+      {
+        "key": "exercise",
+        "label": "규칙적인 운동 (주 3회 이상)",
+        "score": 4,
+        "strength": "규칙적인 운동 습관은 자기관리의 기본이에요.",
+        "label_en": "Regular exercise (3+ times a week)",
+        "strength_en": "A regular exercise habit is the foundation of self-care."
+      },
+      {
+        "key": "care",
+        "label": "피부·패션 등 자기관리",
+        "score": 4,
+        "strength": "자기관리가 잘 되어 있어 첫인상이 반짝여요.",
+        "label_en": "Grooming & personal style",
+        "strength_en": "You take good care of yourself — great first impression."
+      },
+      {
+        "key": "nosmoke",
+        "label": "흡연 안 함",
+        "score": 4,
+        "strength": "비흡연은 건강 지킴이, 가족에게도 큰 장점이에요.",
+        "label_en": "Non-smoker",
+        "strength_en": "Not smoking is a big plus for health and family."
+      },
+      {
+        "key": "drink",
+        "label": "음주는 절제해서 (주 2회 이하)",
+        "score": 4,
+        "strength": "절제된 음주 습관은 건강한 생활 리듬을 보여줘요.",
+        "label_en": "Drinks in moderation (≤ 2×/week)",
+        "strength_en": "Moderate drinking shows a healthy rhythm."
+      },
+      {
+        "key": "cooking",
+        "label": "요리·집안일 기본은 해요",
+        "score": 4,
+        "strength": "요리·집안일 실력은 일상의 맞춤을 높여줘요.",
+        "label_en": "Can cook & handle chores",
+        "strength_en": "Cooking and chores make everyday life click."
+      }
+    ],
+    "ageScores": [
+      {
+        "min": 20,
+        "max": 24,
+        "score": 10
+      },
+      {
+        "min": 25,
+        "max": 27,
+        "score": 12.5
+      },
+      {
+        "min": 28,
+        "max": 32,
+        "score": 15
+      },
+      {
+        "min": 33,
+        "max": 35,
+        "score": 14
+      },
+      {
+        "min": 36,
+        "max": 38,
+        "score": 12.5
+      },
+      {
+        "min": 39,
+        "max": 41,
+        "score": 11
+      },
+      {
+        "min": 42,
+        "max": 45,
+        "score": 9.5
+      },
+      {
+        "min": 46,
+        "max": 50,
+        "score": 7.5
+      },
+      {
+        "min": 51,
+        "max": 55,
+        "score": 6
+      },
+      {
+        "min": 56,
+        "max": 60,
+        "score": 4.5
+      },
+      {
+        "min": 61,
+        "max": 69,
+        "score": 3
+      }
+    ],
+    "maxPoints": {
+      "econ": 35,
+      "housing": 15,
+      "stability": 25,
+      "life": 25
+    },
+    "heightBonus": {
+      "max": 5,
+      "base": {
+        "M": 160,
+        "F": 150
+      },
+      "span": 20
+    },
+    "categories": [
+      {
+        "key": "econ",
+        "label": "경제력",
+        "emoji": "💰",
+        "strength": "연봉·자산 순위가 또래 상위권이라 경제력이 든든한 강점이에요.",
+        "improve": "저축률을 조금만 더 높이거나 소득을 키우면 경제력 점수가 쑥 오르는 항목이에요.",
+        "label_en": "Finances",
+        "strength_en": "Your income and net worth ranks are strong for your age — finances are a real strength.",
+        "improve_en": "Raising your savings rate or growing income can lift this score quickly."
+      },
+      {
+        "key": "housing",
+        "label": "주거",
+        "emoji": "🏠",
+        "strength": "주거 형태가 안정적이라 주거 항목에서 좋은 점수를 받았어요.",
+        "improve": "전세·자가 등 더 안정적인 주거로 옮겨가면 주거 점수가 크게 올라요.",
+        "label_en": "Housing",
+        "strength_en": "Your housing situation is stable and scores well in this category.",
+        "improve_en": "Moving to more stable housing (deposit lease or ownership) can raise this score a lot."
+      },
+      {
+        "key": "stability",
+        "label": "연령·안정성",
+        "emoji": "🧭",
+        "strength": "나이와 직군 안정성이 잘 맞아떨어져 안정감 있는 항목이에요.",
+        "improve": "경력·자격·고용 안정성을 보완하면 안정성 점수를 올릴 수 있어요.",
+        "label_en": "Age & Stability",
+        "strength_en": "Your age and career stability line up — a solid, dependable category.",
+        "improve_en": "Building experience, certifications or job stability adds points here."
+      },
+      {
+        "key": "life",
+        "label": "라이프",
+        "emoji": "✨",
+        "strength": "운동·자기관리 등 라이프스타일이 밝은 강점이에요.",
+        "improve": "운동·자기관리·절주 같은 생활 습관 체크를 하나씩 더해보면 좋아요.",
+        "label_en": "Lifestyle",
+        "strength_en": "Exercise and self-care give you a bright lifestyle score.",
+        "improve_en": "Add one more healthy habit check — exercise, self-care or moderation."
+      }
+    ],
+    "grades": [
+      {
+        "grade": 10,
+        "code": "S+",
+        "minScore": 90,
+        "desc": "경제력·주거·안정성·라이프가 고루 빛나는 최상위 등급이에요. 결정사 스타일 종합 1등급!",
+        "desc_en": "Top grade across finances, housing, stability and lifestyle. Matchmaker-style overall S+!"
+      },
+      {
+        "grade": 9,
+        "code": "S",
+        "minScore": 82,
+        "desc": "거의 모든 항목이 상위권인 반짝이는 등급이에요. 부족한 한 끗만 채우면 S+도 노려볼 수 있어요.",
+        "desc_en": "Almost every category is top tier. One small polish and S+ is within reach."
+      },
+      {
+        "grade": 8,
+        "code": "A+",
+        "minScore": 74,
+        "desc": "상위권 A+ 등급! 강점이 또렷하고, 보완 포인트 하나만 챙겨도 최상위로 올라갈 수 있어요.",
+        "desc_en": "Upper-tier A+! Your strengths are clear — fixing one gap can take you to the top."
+      },
+      {
+        "grade": 7,
+        "code": "A",
+        "minScore": 66,
+        "desc": "단단한 A 등급이에요. 어느 하나 약한 곳 없이 고른 점수대예요.",
+        "desc_en": "A solid A grade — balanced and strong across the board."
+      },
+      {
+        "grade": 6,
+        "code": "B+",
+        "minScore": 58,
+        "desc": "중상위권 B+ 등급! 두세 항목만 보완하면 A권대 진입이 보여요.",
+        "desc_en": "Upper-middle B+! Improve two or three categories and A range is in sight."
+      },
+      {
+        "grade": 5,
+        "code": "B",
+        "minScore": 50,
+        "desc": "평균 수준의 B 등급이에요. 경제력이나 라이프 한 축을 키우면 확 올라갈 수 있어요.",
+        "desc_en": "A middle-of-the-pack B grade. Lift one axis like finances or lifestyle and you jump up."
+      },
+      {
+        "grade": 4,
+        "code": "C+",
+        "minScore": 42,
+        "desc": "성장 여력이 큰 C+ 등급이에요. 강점을 살리고 약점을 하나씩 메워봐요.",
+        "desc_en": "C+ with plenty of room to grow. Play to your strengths and patch the gaps one by one."
+      },
+      {
+        "grade": 3,
+        "code": "C",
+        "minScore": 34,
+        "desc": "C 등급. 지금부터 자기관리와 저축 습관을 더하면 점수가 눈에 띄게 바뀌어요.",
+        "desc_en": "C grade. Better self-care and saving habits will visibly change your score."
+      },
+      {
+        "grade": 2,
+        "code": "D+",
+        "minScore": 26,
+        "desc": "D+ 등급이에요. 재미로 보는 지수일 뿐, 보완 포인트를 하나씩 챙겨보면 금방 올라가요.",
+        "desc_en": "D+ grade — just for fun. Pick one tip at a time and you'll climb quickly."
+      },
+      {
+        "grade": 1,
+        "code": "D",
+        "minScore": 0,
+        "desc": "D 등급이지만 괜찮아요! 자기점검용 지수이니 부담 갖지 말고 강점부터 키워봐요.",
+        "desc_en": "D grade, and that's okay! This is a self-check index — start from your strengths."
+      }
+    ]
+  },
+  "seed": {
+    "wealth": {
+      "tiers": {
+        "1": 120,
+        "2": 210,
+        "3": 310,
+        "4": 380,
+        "5": 420,
+        "6": 380,
+        "7": 290,
+        "8": 190,
+        "9": 130,
+        "10": 50
+      },
+      "ages": {
+        "20s": 310,
+        "30s": 780,
+        "40s": 720,
+        "50s": 470,
+        "60s": 200
+      }
+    },
+    "marriage": {
+      "tiers": {
+        "1": 80,
+        "2": 150,
+        "3": 230,
+        "4": 300,
+        "5": 330,
+        "6": 300,
+        "7": 230,
+        "8": 150,
+        "9": 80,
+        "10": 40
+      },
+      "ages": {
+        "20s": 330,
+        "30s": 720,
+        "40s": 520,
+        "50s": 260,
+        "60s": 60
+      }
+    }
+  },
+  "services": [
+    {
+      "emoji": "💰",
+      "name": "연봉 실수령액 계산기",
+      "desc": "연봉·퇴직금·실업급여 3초 계산",
+      "url": "https://salary.1yeol.com",
+      "name_en": "Salary Take-home Pay Calculator",
+      "desc_en": "Net pay, severance & unemployment in 3 seconds"
+    },
+    {
+      "emoji": "🧾",
+      "name": "연말정산 계산기",
+      "desc": "환급액·카드 황금비율 바로 확인",
+      "url": "https://tax.1yeol.com",
+      "name_en": "Year-end Tax Refund Calculator",
+      "desc_en": "Check your tax refund instantly"
+    },
+    {
+      "emoji": "⚖️",
+      "name": "현실 밸런스 테스트",
+      "desc": "10문항으로 보는 내 현실 캐릭터",
+      "url": "https://type.1yeol.com",
+      "name_en": "Reality Balance Test",
+      "desc_en": "10 questions to reveal your reality character"
+    }
+  ],
+  "faq": [
+    {
+      "q": "측정 결과는 무료인가요?",
+      "a": "네. 로그인 없이 무료로 연봉·자산 10티어와 결혼 시장 등급을 측정하고 결과 카드 PNG도 저장할 수 있어요.",
+      "q_en": "Is it free to check my rank?",
+      "a_en": "Yes. No login needed — measure your income & net worth tier and marriage market grade for free, and save a PNG result card."
+    },
+    {
+      "q": "입력한 연봉·자산 정보는 서버에 저장되나요?",
+      "a": "아니요. 연봉·순자산·키 같은 입력값은 브라우저 메모리에서만 계산되고 서버로 전송되거나 저장되지 않아요. 서버에는 탭 종류, 티어(1~10), 연령대, 시각만 익명 통계로 쌓여요.",
+      "q_en": "Is my income or net worth stored on a server?",
+      "a_en": "No. Income, net worth and height are calculated only in your browser's memory and never sent to or stored on a server. The server only collects anonymous stats: tab, tier (1–10), age group and time."
+    },
+    {
+      "q": "티어와 등급은 어떤 기준인가요?",
+      "a": "연봉은 국세청 근로소득 백분위(2024년 귀속), 자산은 국가데이터처 「2026년 가계금융복지조사」의 연령대별 순자산 분포를 근거로 계산한 참고용 추정치예요. 결혼 시장 등급은 경제력·주거·연령/안정성·라이프 4개 항목을 유쾌하게 각색한 재미·자기점검용 지수예요.",
+      "q_en": "How are the tiers and grades calculated?",
+      "a_en": "Income uses U.S. Census Bureau CPS ASEC 2025 percentiles (2024 income) scaled by age-group medians; net worth uses the Federal Reserve's Survey of Consumer Finances (2022) by age and household type. The marriage market grade is a fun self-check index across finances, housing, age & stability and lifestyle."
+    },
+    {
+      "q": "결과가 낮게 나왔는데 괜찮나요?",
+      "a": "이 측정기는 재미와 자기점검을 위한 도구예요. 사람의 가치를 등급으로 평가하는 것이 아니며, 보완 포인트를 참고해 한 걸음씩 쌓아가면 충분해요.",
+      "q_en": "My result came out low — is that okay?",
+      "a_en": "This tool is for fun and self-checking. It does not grade anyone's worth — use the improvement tips and take it one step at a time."
+    },
+    {
+      "q": "친구와 비교하려면 어떻게 하나요?",
+      "a": "결과 화면의 '링크 복사'로 공유 링크를 보내면 입력값 없이 티어·등급 요약만 담겨요. 친구가 링크를 열면 서로의 결과를 나란히 비교할 수 있어요.",
+      "q_en": "How do I compare with friends?",
+      "a_en": "Tap 'Copy link' on your result. The share link carries only your tier/grade summary — no personal inputs. When your friend opens it, you can compare your results side by side."
+    }
+  ],
+  "statsEn": {
+    "asOf": "2025-09 · SCF 2022",
+    "income": {
+      "label": "U.S. Census CPS ASEC 2025 (2024 income)",
+      "detail": "U.S. Census Bureau, Current Population Survey Annual Social and Economic Supplement 2025 (Income in the United States: 2024, P60-286). Median earnings of full-time, year-round workers by age ($63,360 overall). Percentile curve and age scaling are estimates built from published medians.",
+      "national": {
+        "average": 95000,
+        "median": 63360,
+        "anchors": [
+          {
+            "p": 10,
+            "v": 22000
+          },
+          {
+            "p": 20,
+            "v": 33000
+          },
+          {
+            "p": 30,
+            "v": 43000
+          },
+          {
+            "p": 40,
+            "v": 52000
+          },
+          {
+            "p": 50,
+            "v": 63360
+          },
+          {
+            "p": 60,
+            "v": 75000
+          },
+          {
+            "p": 70,
+            "v": 89000
+          },
+          {
+            "p": 80,
+            "v": 110000
+          },
+          {
+            "p": 90,
+            "v": 160000
+          },
+          {
+            "p": 95,
+            "v": 220000
+          },
+          {
+            "p": 99,
+            "v": 450000
+          },
+          {
+            "p": 99.9,
+            "v": 1200000
+          }
+        ]
+      },
+      "byAge": {
+        "20s": {
+          "average": 51400,
+          "factor": 0.61427
+        },
+        "30s": {
+          "average": 79800,
+          "factor": 0.95455
+        },
+        "40s": {
+          "average": 93700,
+          "factor": 1.12027
+        },
+        "50s": {
+          "average": 95600,
+          "factor": 1.14362
+        },
+        "60s": {
+          "average": 86900,
+          "factor": 1.03851
+        }
+      }
+    },
+    "wealth": {
+      "label": "Federal Reserve Survey of Consumer Finances (2022)",
+      "detail": "Board of Governors of the Federal Reserve System, Survey of Consumer Finances 2022 (Changes in U.S. Family Finances from 2019 to 2022). Household net worth by age of household head; overall percentiles (25th/50th/75th/90th) from the SCF; age-group curves scaled by published medians. Top-10% tail is log-extrapolated from the published 90th percentile.",
+      "overall": {
+        "average": 1063700,
+        "median": 192900,
+        "anchors": [
+          {
+            "p": 10,
+            "v": 0
+          },
+          {
+            "p": 25,
+            "v": 27100
+          },
+          {
+            "p": 50,
+            "v": 192900
+          },
+          {
+            "p": 75,
+            "v": 658900
+          },
+          {
+            "p": 90,
+            "v": 1938000
+          }
+        ]
+      },
+      "tailAlpha": 1.1,
+      "byAge": {
+        "20s": {
+          "median": 39000,
+          "average": 183500
+        },
+        "30s": {
+          "median": 135600,
+          "average": 549600
+        },
+        "40s": {
+          "median": 247200,
+          "average": 975800
+        },
+        "50s": {
+          "median": 364500,
+          "average": 1566900
+        },
+        "60s": {
+          "median": 404000,
+          "average": 1720000
+        }
+      },
+      "households": {
+        "single": {
+          "median": 22700,
+          "average": 199000
+        },
+        "dual": {
+          "median": 251000,
+          "average": 1160000
+        }
+      }
+    },
+    "householdIncome": {
+      "label": "U.S. Census household income (2024)",
+      "detail": "U.S. Census Bureau CPS ASEC 2025: median household income by age of householder (2024, $83,730 overall). Percentile curve and age scaling are estimates built from published medians (P60-286, Table A-1).",
+      "average": 118000,
+      "median": 83730,
+      "anchors": [
+        {
+          "p": 10,
+          "v": 17000
+        },
+        {
+          "p": 20,
+          "v": 30000
+        },
+        {
+          "p": 30,
+          "v": 43500
+        },
+        {
+          "p": 40,
+          "v": 60000
+        },
+        {
+          "p": 50,
+          "v": 83730
+        },
+        {
+          "p": 60,
+          "v": 107000
+        },
+        {
+          "p": 70,
+          "v": 136000
+        },
+        {
+          "p": 80,
+          "v": 178000
+        },
+        {
+          "p": 90,
+          "v": 255000
+        }
+      ],
+      "tailAlpha": 1.25,
+      "byAge": {
+        "20s": {
+          "median": 60310,
+          "average": 83200
+        },
+        "30s": {
+          "median": 90100,
+          "average": 124300
+        },
+        "40s": {
+          "median": 106100,
+          "average": 146400
+        },
+        "50s": {
+          "median": 116800,
+          "average": 161200
+        },
+        "60s": {
+          "median": 56680,
+          "average": 78200
+        }
+      }
+    }
+  },
+  "limits": {
+    "ko": {
+      "annualMax": 300000,
+      "worthMin": -50000,
+      "worthMax": 1000000
+    },
+    "en": {
+      "annualMax": 10000000,
+      "worthMin": -1000000,
+      "worthMax": 100000000
+    }
+  },
+  "i18n": {
+    "ko": {
+      "meta.title": "당신의 순위는? — 연봉·자산 10티어 & 결혼 등급 측정기",
+      "meta.desc": "내 연봉·순자산이 같은 나이대에서 상위 몇 %인지 10단계 티어로 알려주는 무료 도구. 결혼 시장 신랑·신부 1~10등급(S+~D) 재미 지수도 함께! 입력값은 브라우저에서만 계산되고 서버로 보내지 않아요. 결과 카드 PNG 저장·공유 가능.",
+      "meta.keywords": "당신의 순위는, 연봉 순위, 자산 순위, 10티어, 수저 테스트, 결혼 등급, 결혼 시장 등급, 연봉 상위 몇 프로, 순자산 상위, 가계금융복지조사, 국세청 근로소득 백분위",
+      "meta.siteName": "당신의 순위는?",
+      "meta.ogTitle": "당신의 순위는? — 연봉·자산 10티어 & 결혼 등급 측정기",
+      "meta.ogDesc": "내 연봉·순자산은 같은 나이대 상위 몇 %일까? 10단계 티어와 결혼 시장 등급(S+~D)을 무료로 측정하고 결과 카드로 공유해 보세요.",
+      "meta.twTitle": "당신의 순위는? — 연봉·자산 10티어 & 결혼 등급 측정기",
+      "meta.twDesc": "내 연봉·순자산은 또래 상위 몇 %? 결혼 시장 등급은? 무료로 측정하고 PNG 카드로 공유해 보세요.",
+      "meta.ogImageAlt": "당신의 순위는? — 연봉·자산 10티어 & 결혼 등급 측정기",
+      "meta.ogLocale": "ko_KR",
+      "a11y.skip": "본문으로 건너뛰기",
+      "a11y.langSwitch": "언어 선택",
+      "a11y.ad": "광고",
+      "a11y.tablist": "측정기 선택",
+      "brand.homeAria": "당신의 순위는? 홈",
+      "brand.name": "당신의 순위는?",
+      "brand.sub": "연봉·자산 10티어 & 결혼 등급 측정기",
+      "nav.measure": "측정하기",
+      "nav.privacy": "개인정보처리방침",
+      "ad.top": "AD · 상단 디스플레이",
+      "ad.mid": "AD · 중간 인아티클",
+      "ad.bottom": "AD · 하단 멀티플렉스",
+      "hero.kicker": "💼 연봉·자산 10티어 &nbsp;·&nbsp; 💍 결혼 등급 측정기",
+      "hero.title": "당신의 순위는<span class=\"hl\">?</span>",
+      "hero.sub": "내 연봉·순자산은 같은 나이대에서 <b>상위 몇 %</b>일까요?<br>통계청·국세청 공개 통계를 기준으로 <b>10단계 티어</b>와 <b>결혼 시장 등급(S+~D)</b>을 재미있게 확인해 보세요.",
+      "hero.chip1": "🔒 입력값 서버 전송 0%",
+      "hero.chip2": "🧮 브라우저에서만 계산",
+      "hero.chip3": "🖼️ 결과 카드 PNG 저장",
+      "hero.chip4": "🤝 친구와 비교하기",
+      "hero.statsPrefix": "지금까지",
+      "hero.statsSuffix": "명이 익명 참여했어요",
+      "tab.wealth.title": "내 연봉·자산 10티어",
+      "tab.wealth.sub": "또래 상위 몇 %? 10단계 티어",
+      "tab.marriage.title": "결혼 시장 등급 측정기",
+      "tab.marriage.sub": "신랑·신부 1~10등급 (S+~D)",
+      "age.20s": "20대 (20~29세)",
+      "age.30s": "30대 (30~39세)",
+      "age.40s": "40대 (40~49세)",
+      "age.50s": "50대 (50~59세)",
+      "age.60s": "60대 이상 (60세+)",
+      "wf.title": "💼 내 연봉·자산 10티어",
+      "wf.sub": "나이대·연봉·순자산·가구 형태를 넣으면 같은 연령대에서 상위 몇 %인지 10단계 티어로 알려줘요.",
+      "wf.age": "나이대",
+      "wf.salary": "세전 연봉 (만원)",
+      "wf.salaryMonthly": "월급 (세전, 만원)",
+      "wf.modeAnnual": "연봉",
+      "wf.modeMonthly": "월급",
+      "wf.salaryPlaceholder": "예: 4000",
+      "wf.salaryHint": "월급으로 바꾸면 월 × 12로 자동 환산해요. 비과세 제외 세전 기준.",
+      "wf.worth": "순자산 (만원)",
+      "wf.worthPlaceholder": "예: 15000 (자산 − 부채)",
+      "wf.worthHint": "집·예금·주식·전세보증금 등 자산에서 대출 등 부채를 뺀 금액. 빚이 더 많으면 -를 붙여요.",
+      "wf.household": "가구 형태",
+      "wf.hhSingle": "1인 가구",
+      "wf.hhDual": "맞벌이 (부부 합산)",
+      "wf.hhHint": "1인 가구는 개인 연봉·1인 가구 자산 분포, 맞벌이는 부부 합산 연봉·2인 가구 자산 분포와 비교해요.",
+      "wf.submit": "내 티어 확인하기 →",
+      "wf.privacy": "🔒 입력한 금액은 브라우저 메모리에서만 계산되고 서버로 전송되지 않아요.",
+      "wr.badge": "{tier} / 10 티어",
+      "wr.topline": "동일 연령대 종합 상위 {top} · {label}",
+      "wr.top": "상위 {top}",
+      "wr.metricIncome": "세전 연봉",
+      "wr.metricWealth": "순자산",
+      "wr.metricCombined": "종합 순위",
+      "wr.balanceH": "⚖️ 소득 vs 자산 균형 진단",
+      "wr.compareH": "📊 같은 나이대 평균 비교",
+      "wr.compareIncome": "세전 연봉 (같은 나이대)",
+      "wr.compareWealth": "순자산 (같은 나이대)",
+      "wr.compareMine": "내 값 <b>{v}</b>",
+      "wr.compareAvg": "평균 <b>{v}</b>",
+      "wr.compareNote": "같은 나이대 중앙값: 연봉 {i} · 순자산 {w} · {hhLabel} {hhVal}",
+      "wr.hhRefSingle": "1인 가구 평균 순자산",
+      "wr.hhRefDual": "2인 가구 평균 순자산",
+      "wr.distH": "📈 참여자 티어 분포",
+      "wr.distUnit": "명",
+      "wr.save": "결과 카드 PNG 저장",
+      "wr.copy": "링크 복사 · 친구와 비교",
+      "wr.retry": "다시 측정",
+      "wr.shareLabel": "공유 링크(입력값 없음): ",
+      "wr.disclaimer": "참고용 추정치예요. 연봉은 비과세 제외 세전 총급여 기준(국세청 2024년 귀속 근로소득 백분위·연령별 평균으로 스케일한 추정), 자산은 가구 단위 순자산(국가데이터처 「2026년 가계금융복지조사」·2026-03-31 기준)을 연령대 중앙값으로 스케일한 추정이에요.",
+      "mf.title": "💍 결혼 시장 신랑·신부 등급 측정기",
+      "mf.sub": "경제력·주거·연령/안정성·라이프 4개 항목으로 1~10등급(S+~D)을 계산해요. <b>재미·자기점검용</b> 지수예요.",
+      "mf.gender": "성별",
+      "mf.groom": "신랑 (남성)",
+      "mf.bride": "신부 (여성)",
+      "mf.age": "나이 (세)",
+      "mf.agePlaceholder": "예: 32",
+      "mf.salary": "세전 연봉 (만원)",
+      "mf.salaryMonthly": "월급 (세전, 만원)",
+      "mf.salaryPlaceholder": "예: 4500",
+      "mf.worth": "순자산 (만원)",
+      "mf.worthPlaceholder": "예: 12000",
+      "mf.height": "키 (cm)",
+      "mf.heightPlaceholder": "예: 175",
+      "mf.housing": "주거 형태",
+      "mf.housingPlaceholder": "선택해 주세요",
+      "mf.job": "직군 / 안정성",
+      "mf.jobPlaceholder": "선택해 주세요",
+      "mf.life": "라이프스타일 / 자기관리 (해당하는 항목 체크)",
+      "mf.lifeExercise": "규칙적인 운동 (주 3회 이상)",
+      "mf.lifeCare": "피부·패션 등 자기관리",
+      "mf.lifeNosmoke": "흡연 안 함",
+      "mf.lifeDrink": "음주는 절제해서 (주 2회 이하)",
+      "mf.lifeCooking": "요리·집안일 기본은 해요",
+      "mf.housingOwn": "자가",
+      "mf.housingJeonse": "전세",
+      "mf.housingMonthly": "월세",
+      "mf.housingParents": "부모님과 함께",
+      "mf.jobPublic": "공무원·교사·공기업",
+      "mf.jobBig": "대기업·전문직",
+      "mf.jobMid": "중견기업·일반직",
+      "mf.jobSme": "중소기업",
+      "mf.jobBiz": "자영업·프리랜서",
+      "mf.jobPrep": "학생·취업준비",
+      "mf.heightHint": "키는 라이프 항목의 가점(최대 5점)으로만 반영돼요. 절대적 기준이 아니에요.",
+      "mf.submit": "내 등급 확인하기 →",
+      "mf.privacy": "🔒 입력값은 브라우저에서만 계산 · 서버에는 탭·등급·연령대만 익명 통계로 쌓여요.",
+      "mr.groomLabel": "신랑 (남성)",
+      "mr.brideLabel": "신부 (여성)",
+      "mr.badge": "{grade} / 10 등급",
+      "mr.total": "{total}점",
+      "mr.barsH": "📊 항목별 점수",
+      "mr.scoreOf": "<b>{score}</b> / {max}점",
+      "mr.strengthsH": "🌟 강점 TOP 2",
+      "mr.improveH": "🛠️ 보완 포인트",
+      "mr.distH": "📈 참여자 등급 분포",
+      "mr.disclaimer": "재미·자기점검용 지수예요. 사람의 가치를 등급으로 평가하는 것이 아니며, 경제력 35점·주거 15점·연령/안정성 25점·라이프 25점(자기관리 체크 20 + 키 가점 5) 합계 100점을 S+~D 10등급으로 나눠 보여줘요. 성별에 따른 차별 기준은 두지 않았어요.",
+      "mr.meta": "{age}세 · {housing} · {job} · 연봉 상위 {i} · 순자산 상위 {w}",
+      "dist.live": "익명 집계 실시간 분포(기준 분포 포함)",
+      "dist.baseline": "기본 분포",
+      "dist.fallback": "지금은 기본 분포로 보여드리고 있어요.",
+      "stats.fallbackNote": "지금은 기본 분포로 통계를 보여드리고 있어요.",
+      "services.h": "이어서 해볼 만한 1yeol.com 무료 도구",
+      "svc.salary.name": "연봉 실수령액 계산기",
+      "svc.salary.desc": "연봉·퇴직금·실업급여 3초 계산",
+      "svc.tax.name": "연말정산 계산기",
+      "svc.tax.desc": "환급액·카드 황금비율 바로 확인",
+      "svc.type.name": "현실 밸런스 테스트",
+      "svc.type.desc": "10문항으로 보는 내 현실 캐릭터",
+      "info.h": "이 측정기는 어떻게 계산하나요?",
+      "info.w_title": "💼 연봉·자산 10티어",
+      "info.w_body": "연봉(세전 총급여)은 국세청 「근로소득 백분위(천분위) 자료」 2024년 귀속의 전국 백분위를 연령대별 평균 총급여 격차로 스케일해 같은 나이대 상위 %를 구해요. 순자산은 국가데이터처·한국은행·금융감독원 「2026년 가계금융복지조사」(2026-03-31 기준)의 연령대별 순자산 중앙값과 가구원 수(1인/2인) 분포를 반영해요. 두 순위를 반반씩 합친 종합 상위 %로 10단계 티어를 정해요.",
+      "info.m_title": "💍 결혼 시장 등급",
+      "info.m_body": "결정사에서 흔히 보는 항목을 유쾌하게 각색한 재미·자기점검용 지수예요. 경제력 35점(연봉 순위 20 + 순자산 순위 15), 주거 15점, 연령·안정성 25점(나이 15 + 직군 10), 라이프 25점(자기관리 체크 5개×4 + 키 가점 최대 5)을 합산해 1~10등급(S+~D)으로 보여줘요. 성별에 따른 차별 기준은 두지 않았어요.",
+      "info.p_title": "🔒 개인정보 보호",
+      "info.p_body": "연봉·순자산·키 같은 입력값은 100% 브라우저 메모리에서 계산하고 서버로 보내지 않아요. 서버(Cloudflare D1)에는 탭 종류, 티어(1~10), 연령대, 시각만 익명 통계로 쌓여 참여자 분포에 쓰여요. 공유 링크에도 입력값이 아니라 티어·등급 요약만 담겨요.",
+      "faq.h": "자주 묻는 질문",
+      "faq.q1": "측정 결과는 무료인가요?",
+      "faq.a1": "네. 로그인 없이 무료로 연봉·자산 10티어와 결혼 시장 등급을 측정하고 결과 카드 PNG도 저장할 수 있어요.",
+      "faq.q2": "입력한 연봉·자산 정보는 서버에 저장되나요?",
+      "faq.a2": "아니요. 연봉·순자산·키 같은 입력값은 브라우저 메모리에서만 계산되고 서버로 전송되거나 저장되지 않아요. 서버에는 탭 종류, 티어(1~10), 연령대, 시각만 익명 통계로 쌓여요.",
+      "faq.q3": "티어와 등급은 어떤 기준인가요?",
+      "faq.a3": "연봉은 국세청 근로소득 백분위(2024년 귀속), 자산은 국가데이터처 「2026년 가계금융복지조사」의 연령대별 순자산 분포를 근거로 계산한 참고용 추정치예요. 결혼 시장 등급은 경제력·주거·연령/안정성·라이프 4개 항목을 유쾌하게 각색한 재미·자기점검용 지수예요.",
+      "faq.q4": "결과가 낮게 나왔는데 괜찮나요?",
+      "faq.a4": "이 측정기는 재미와 자기점검을 위한 도구예요. 사람의 가치를 등급으로 평가하는 것이 아니며, 보완 포인트를 참고해 한 걸음씩 쌓아가면 충분해요.",
+      "faq.q5": "친구와 비교하려면 어떻게 하나요?",
+      "faq.a5": "결과 화면의 '링크 복사'로 공유 링크를 보내면 입력값 없이 티어·등급 요약만 담겨요. 친구가 링크를 열면 서로의 결과를 나란히 비교할 수 있어요.",
+      "info.source": "통계 출처: 국가데이터처·한국은행·금융감독원 「2026년 가계금융복지조사」(2026-12-03 공표) · 국세청 「근로소득 백분위(천분위) 자료」 2024년 귀속 · 국세통계연보 2025. 이 사이트의 결과는 공개 통계를 바탕으로 한 참고용 추정치이며 법적·재무적 판단의 근거가 아닙니다.",
+      "footer.rank": "당신의 순위는?",
+      "footer.salary": "연봉 실수령액",
+      "footer.tax": "연말정산",
+      "footer.type": "현실 밸런스 테스트",
+      "footer.privacy": "개인정보처리방침",
+      "footer.copy": "© 2026 grade.1yeol.com · 당신의 순위는? — 연봉·자산 10티어 & 결혼 등급 측정기 · 익명 통계만 집계합니다",
+      "shared.kicker": "🔗 친구가 공유한 결과",
+      "shared.wealthSub": "{tier} / 10 티어 · 연봉 상위 {i}% · 순자산 상위 {w}%",
+      "shared.compareTitle": "친구 vs 나",
+      "shared.friend": "친구",
+      "shared.me": "나",
+      "shared.friendTier": "{emoji} {tier}티어",
+      "shared.myTier": "{tier}티어",
+      "shared.sameTier": "친구와 같은 티어예요! 🎉",
+      "shared.myTierHigher": "내 티어가 {d}단계 위예요 😎",
+      "shared.friendTierHigher": "친구 티어가 {d}단계 위예요 🔥",
+      "shared.goMeasure": "나도 측정해 보기 →",
+      "shared.marriageTitle": "결혼 시장 등급 {g}등급 ({code})",
+      "shared.marriageSub": "{gender} · 종합 {total}점 / 100점",
+      "shared.groom": "신랑",
+      "shared.bride": "신부",
+      "shared.friendGrade": "{code} · {g}등급",
+      "shared.myGrade": "{code} · {g}등급",
+      "shared.sameGrade": "친구와 같은 등급이에요! 🤝",
+      "shared.myGradeHigher": "내 등급이 {d}단계 위예요 😎",
+      "shared.friendGradeHigher": "친구 등급이 {d}단계 위예요 🔥",
+      "js.errAgeGroup": "나이대를 선택해 주세요.",
+      "js.errSalary": "세전 연봉(월급)을 입력해 주세요.",
+      "js.errWorth": "순자산을 입력해 주세요. (없으면 0)",
+      "js.errSalaryRange": "연봉은 0 ~ 30억원 사이로 입력해 주세요.",
+      "js.errSalaryRangeEn": "연봉은 0 ~ 30억원 사이로 입력해 주세요.",
+      "js.errWorthRange": "순자산은 -5억 ~ 100억원 사이로 입력해 주세요.",
+      "js.errCheck": "입력값을 다시 확인해 주세요.",
+      "js.errGender": "성별(신랑/신부)을 선택해 주세요.",
+      "js.errAge": "나이는 20~69세 사이로 입력해 주세요.",
+      "js.errRange2": "연봉·순자산 범위를 확인해 주세요.",
+      "js.errHeight": "키는 140~210cm 사이로 입력해 주세요.",
+      "js.errHousing": "주거 형태를 선택해 주세요.",
+      "js.errJob": "직군/안정성을 선택해 주세요.",
+      "js.toastPngOk": "결과 카드 PNG를 저장했어요!",
+      "js.toastPngFail": "PNG 저장에 실패했어요",
+      "js.toastCopyOk": "공유 링크를 복사했어요!",
+      "js.toastCopyFail": "복사에 실패했어요",
+      "js.copyFailLong": "링크 복사에 실패했어요. 주소를 길게 눌러 복사해 주세요.",
+      "js.statsAdded": "방금 결과가 익명 통계에 더해졌어요.",
+      "js.statsPending": "통계 반영은 잠시 후 다시 시도돼요. 결과는 정상이에요.",
+      "js.shareNote": "공유 링크 복사 완료 · 입력값 없이 티어/등급 요약만 담겨요",
+      "js.placeholderAnnual": "예: 4000",
+      "js.placeholderMonthly": "예: 300",
+      "card.wealthKicker": "내 연봉·자산 10티어",
+      "card.tierLine": "{tier} / 10 티어 · 동일 연령대 종합 상위 {top}",
+      "card.income": "세전 연봉",
+      "card.wealth": "순자산",
+      "card.combined": "종합 순위",
+      "card.topPrefix": "상위 {top}",
+      "card.sourceNote": "연봉: 국세청 2024년 귀속 근로소득 백분위 · 자산: 2026년 가계금융복지조사 기준 참고용",
+      "card.marriageKickerGroom": "결혼 시장 신랑 등급 측정기",
+      "card.marriageKickerBride": "결혼 시장 신부 등급 측정기",
+      "card.marriageLine": "결혼 시장 {g}등급 · 종합 {total}점",
+      "card.strengths": "강점 TOP 2: {list}",
+      "card.marriageNote": "재미·자기점검용 지수 · 경제력·주거·연령/안정성·라이프 4개 항목 기준",
+      "a11y.mainNav": "주요 메뉴",
+      "a11y.footerNav": "사이트 안내",
+      "a11y.modeToggle": "연봉/월급 입력 단위",
+      "a11y.resultWealth": "연봉·자산 10티어 결과",
+      "a11y.resultMarriage": "결혼 시장 등급 결과",
+      "wr.badgePlaceholder": "7 / 10 티어",
+      "wr.namePlaceholder": "에메랄드 수저",
+      "mr.badgePlaceholder": "7 / 10 등급",
+      "mr.totalPlaceholder": "70점"
+    },
+    "en": {
+      "meta.title": "What's Your Rank? — Income, Net Worth & Dating/Marriage Tier Check",
+      "meta.desc": "Find out what percentile your income and net worth are in for your age group, get a 10-tier rank, and check your fun dating/marriage market grade (S+ to D). Free, no login — your numbers are calculated only in your browser and never sent to a server. Save a PNG result card and compare with friends.",
+      "meta.keywords": "what's your rank, income percentile, net worth percentile, net worth by age, income by age, marriage market grade, tier test, how rich am I, SCF, CPS income, free calculator",
+      "meta.siteName": "What's Your Rank?",
+      "meta.ogTitle": "What's Your Rank? — Income, Net Worth & Dating/Marriage Tier Check",
+      "meta.ogDesc": "What percentile are your income and net worth for your age? Check your 10-tier rank and marriage market grade (S+ to D) free, and share a result card.",
+      "meta.twTitle": "What's Your Rank? — Income, Net Worth & Marriage Tier Check",
+      "meta.twDesc": "What's your income percentile? What's your marriage market grade? Measure free and share a PNG card.",
+      "meta.ogImageAlt": "What's Your Rank? — Income, Net Worth & Marriage Tier Check",
+      "meta.ogLocale": "en_US",
+      "a11y.skip": "Skip to content",
+      "a11y.langSwitch": "Language",
+      "a11y.ad": "Advertisement",
+      "a11y.tablist": "Choose a tool",
+      "brand.homeAria": "What's Your Rank? Home",
+      "brand.name": "What's Your Rank?",
+      "brand.sub": "Income, Net Worth & Marriage Tier Check",
+      "nav.measure": "Measure",
+      "nav.privacy": "Privacy Policy",
+      "ad.top": "AD · Top display",
+      "ad.mid": "AD · In-article",
+      "ad.bottom": "AD · Bottom multiplex",
+      "hero.kicker": "💼 Income & Net Worth 10 Tiers &nbsp;·&nbsp; 💍 Marriage Market Grade",
+      "hero.title": "What's Your <span class=\"hl\">Rank</span>?",
+      "hero.sub": "What <b>percentile</b> are your income and net worth in for your age group?<br>Based on Census &amp; Federal Reserve public data, check your <b>10-tier rank</b> and <b>marriage market grade (S+ to D)</b> — just for fun.",
+      "hero.chip1": "🔒 0% of inputs sent to a server",
+      "hero.chip2": "🧮 Calculated in your browser only",
+      "hero.chip3": "🖼️ Save a PNG result card",
+      "hero.chip4": "🤝 Compare with friends",
+      "hero.statsPrefix": "Joined by",
+      "hero.statsSuffix": "people so far (anonymous)",
+      "tab.wealth.title": "Income & Net Worth 10 Tiers",
+      "tab.wealth.sub": "What percentile? 10-tier rank",
+      "tab.marriage.title": "Marriage Market Grade",
+      "tab.marriage.sub": "Groom & Bride: 10 grades (S+ to D)",
+      "age.20s": "20s (age 20–29)",
+      "age.30s": "30s (age 30–39)",
+      "age.40s": "40s (age 40–49)",
+      "age.50s": "50s (age 50–59)",
+      "age.60s": "60s+ (age 60+)",
+      "wf.title": "💼 My Income & Net Worth — 10 Tiers",
+      "wf.sub": "Enter your age group, income, net worth and household type to see your percentile and 10-tier rank among people your age.",
+      "wf.age": "Age group",
+      "wf.salary": "Pre-tax annual income (USD)",
+      "wf.salaryMonthly": "Monthly pre-tax income (USD)",
+      "wf.modeAnnual": "Annual",
+      "wf.modeMonthly": "Monthly",
+      "wf.salaryPlaceholder": "e.g., 65000",
+      "wf.salaryHint": "Switch to monthly to auto-convert (× 12). Pre-tax gross income.",
+      "wf.worth": "Net worth (USD)",
+      "wf.worthPlaceholder": "e.g., 150000 (assets − debts)",
+      "wf.worthHint": "Everything you own (home, savings, investments, retirement) minus what you owe. Use a minus sign if debts exceed assets.",
+      "wf.household": "Household type",
+      "wf.hhSingle": "Single",
+      "wf.hhDual": "Dual income (combined)",
+      "wf.hhHint": "Single compares your own income with individual earnings and single-person households. Dual income compares combined income with household income and couples.",
+      "wf.submit": "Check my tier →",
+      "wf.privacy": "🔒 Your numbers are calculated only in your browser and never sent to a server.",
+      "wr.badge": "Tier {tier} of 10",
+      "wr.topline": "{label} · Top {top} in your age group",
+      "wr.top": "Top {top}",
+      "wr.metricIncome": "Pre-tax income",
+      "wr.metricWealth": "Net worth",
+      "wr.metricCombined": "Overall rank",
+      "wr.balanceH": "⚖️ Income vs. Net Worth Balance",
+      "wr.compareH": "📊 Compared with your age group average",
+      "wr.compareIncome": "Pre-tax income (same age)",
+      "wr.compareWealth": "Net worth (same age)",
+      "wr.compareMine": "You <b>{v}</b>",
+      "wr.compareAvg": "Avg <b>{v}</b>",
+      "wr.compareNote": "Age-group median: income {i} · net worth {w} · {hhLabel} {hhVal}",
+      "wr.hhRefSingle": "Single-household avg. net worth",
+      "wr.hhRefDual": "Couple-household avg. net worth",
+      "wr.distH": "📈 Participant tier distribution",
+      "wr.distUnit": " people",
+      "wr.save": "Save PNG result card",
+      "wr.copy": "Copy link · Compare with friends",
+      "wr.retry": "Measure again",
+      "wr.shareLabel": "Share link (no personal inputs): ",
+      "wr.disclaimer": "Estimates for reference. Income is pre-tax gross earnings (U.S. Census CPS ASEC 2025, 2024 income, scaled by age-group medians). Net worth is household net worth (Federal Reserve Survey of Consumer Finances 2022, scaled by age-group medians).",
+      "mf.title": "💍 Marriage Market Grade — Groom & Bride",
+      "mf.sub": "Scores 1–10 (S+ to D) across four categories: finances, housing, age & stability, and lifestyle. <b>Just for fun and self-check</b>.",
+      "mf.gender": "Gender",
+      "mf.groom": "Groom (male)",
+      "mf.bride": "Bride (female)",
+      "mf.age": "Age (years)",
+      "mf.agePlaceholder": "e.g., 30",
+      "mf.salary": "Pre-tax annual income (USD)",
+      "mf.salaryMonthly": "Monthly pre-tax income (USD)",
+      "mf.salaryPlaceholder": "e.g., 70000",
+      "mf.worth": "Net worth (USD)",
+      "mf.worthPlaceholder": "e.g., 120000",
+      "mf.height": "Height (cm)",
+      "mf.heightPlaceholder": "e.g., 175",
+      "mf.housing": "Housing",
+      "mf.housingPlaceholder": "Select",
+      "mf.job": "Career / stability",
+      "mf.jobPlaceholder": "Select",
+      "mf.life": "Lifestyle / self-care (check all that apply)",
+      "mf.lifeExercise": "Regular exercise (3+ times a week)",
+      "mf.lifeCare": "Grooming & personal style",
+      "mf.lifeNosmoke": "Non-smoker",
+      "mf.lifeDrink": "Drinks in moderation (≤ 2×/week)",
+      "mf.lifeCooking": "Can cook & handle chores",
+      "mf.housingOwn": "Own home",
+      "mf.housingJeonse": "Jeonse (deposit lease)",
+      "mf.housingMonthly": "Monthly rent",
+      "mf.housingParents": "With parents/family",
+      "mf.jobPublic": "Government · teacher · public sector",
+      "mf.jobBig": "Big company · professional",
+      "mf.jobMid": "Mid-size company · office",
+      "mf.jobSme": "Small company",
+      "mf.jobBiz": "Self-employed · freelance",
+      "mf.jobPrep": "Student · job seeking",
+      "mf.heightHint": "Height adds a small bonus (max 5 pts) to the lifestyle score — not an absolute standard.",
+      "mf.submit": "Check my grade →",
+      "mf.privacy": "🔒 Calculated only in your browser · only tab, grade and age group are stored as anonymous stats.",
+      "mr.groomLabel": "Groom (male)",
+      "mr.brideLabel": "Bride (female)",
+      "mr.badge": "Grade {grade} of 10",
+      "mr.total": "{total} pts",
+      "mr.barsH": "📊 Scores by category",
+      "mr.scoreOf": "<b>{score}</b> / {max} pts",
+      "mr.strengthsH": "🌟 Top 2 strengths",
+      "mr.improveH": "🛠️ Tips to improve",
+      "mr.distH": "📈 Participant grade distribution",
+      "mr.disclaimer": "Just for fun and self-check. This does not grade anyone's worth. 100 points total: finances 35, housing 15, age & stability 25, lifestyle 25 (self-care checks 20 + height bonus up to 5), mapped to 10 grades S+ to D. The same criteria apply to everyone.",
+      "mr.meta": "Age {age} · {housing} · {job} · income top {i} · net worth top {w}",
+      "dist.live": "Live anonymous distribution (incl. baseline)",
+      "dist.baseline": "Baseline distribution",
+      "dist.fallback": "Showing the baseline distribution for now.",
+      "stats.fallbackNote": "Showing the baseline distribution for now.",
+      "services.h": "More free tools on 1yeol.com",
+      "svc.salary.name": "Salary Take-home Pay Calculator",
+      "svc.salary.desc": "Net pay, severance & unemployment in 3 seconds",
+      "svc.tax.name": "Year-end Tax Refund Calculator",
+      "svc.tax.desc": "Check your tax refund instantly",
+      "svc.type.name": "Reality Balance Test",
+      "svc.type.desc": "10 questions to reveal your reality character",
+      "info.h": "How is this calculated?",
+      "info.w_title": "💼 Income & Net Worth 10 Tiers",
+      "info.w_body": "Income (pre-tax earnings) uses the U.S. Census Bureau's CPS ASEC 2025 percentiles (2024 income, full-time year-round workers), scaled by age-group medians. Net worth uses the Federal Reserve's Survey of Consumer Finances (2022) median and mean net worth by age of household head and household type. The two ranks are averaged into an overall top % that sets your 10-tier rank.",
+      "info.m_title": "💍 Marriage Market Grade",
+      "info.m_body": "A fun, self-check index loosely inspired by matchmaker checklists. Finances 35 pts (income percentile 20 + net worth percentile 15), housing 15, age & stability 25 (age 15 + career 10), lifestyle 25 (5 self-care checks × 4 + height bonus up to 5). The total maps to 10 grades (S+ to D). Same criteria for everyone.",
+      "info.p_title": "🔒 Privacy",
+      "info.p_body": "Everything you type — income, net worth, height — is calculated 100% in your browser's memory and never sent to a server. The server (Cloudflare D1) only stores tab, tier (1–10), age group and timestamp as anonymous statistics. Share links carry only the tier/grade summary, never your inputs.",
+      "faq.h": "Frequently Asked Questions",
+      "faq.q1": "Is it free to check my rank?",
+      "faq.a1": "Yes. No login needed — measure your income & net worth tier and marriage market grade for free, and save a PNG result card.",
+      "faq.q2": "Is my income or net worth stored on a server?",
+      "faq.a2": "No. Income, net worth and height are calculated only in your browser's memory and never sent to or stored on a server. The server only collects anonymous stats: tab, tier (1–10), age group and time.",
+      "faq.q3": "How are the tiers and grades calculated?",
+      "faq.a3": "Income uses U.S. Census Bureau CPS ASEC 2025 percentiles (2024 income) scaled by age-group medians; net worth uses the Federal Reserve's Survey of Consumer Finances (2022) by age and household type. The marriage market grade is a fun self-check index across finances, housing, age & stability and lifestyle.",
+      "faq.q4": "My result came out low — is that okay?",
+      "faq.a4": "This tool is for fun and self-checking. It does not grade anyone's worth — use the improvement tips and take it one step at a time.",
+      "faq.q5": "How do I compare with friends?",
+      "faq.a5": "Tap 'Copy link' on your result. The share link carries only your tier/grade summary — no personal inputs. When your friend opens it, you can compare your results side by side.",
+      "info.source": "Sources: U.S. Census Bureau, Current Population Survey ASEC 2025 (Income in the United States: 2024, P60-286) · Board of Governors of the Federal Reserve System, Survey of Consumer Finances (2022). Results are reference estimates from public data and are not financial or legal advice.",
+      "footer.rank": "What's Your Rank?",
+      "footer.salary": "Take-home Pay",
+      "footer.tax": "Tax Refund",
+      "footer.type": "Reality Balance Test",
+      "footer.privacy": "Privacy Policy",
+      "footer.copy": "© 2026 grade.1yeol.com · What's Your Rank? — Income, Net Worth & Marriage Tier Check · Anonymous stats only",
+      "shared.kicker": "🔗 A result shared with you",
+      "shared.wealthSub": "Tier {tier} of 10 · Income top {i}% · Net worth top {w}%",
+      "shared.compareTitle": "Friend vs You",
+      "shared.friend": "Friend",
+      "shared.me": "You",
+      "shared.friendTier": "{emoji} Tier {tier}",
+      "shared.myTier": "Tier {tier}",
+      "shared.sameTier": "You're in the same tier! 🎉",
+      "shared.myTierHigher": "You're {d} tier(s) higher 😎",
+      "shared.friendTierHigher": "Your friend is {d} tier(s) higher 🔥",
+      "shared.goMeasure": "Check my rank →",
+      "shared.marriageTitle": "Marriage Market Grade {g} ({code})",
+      "shared.marriageSub": "{gender} · {total} / 100 pts",
+      "shared.groom": "Groom",
+      "shared.bride": "Bride",
+      "shared.friendGrade": "{code} · Grade {g}",
+      "shared.myGrade": "{code} · Grade {g}",
+      "shared.sameGrade": "You got the same grade! 🤝",
+      "shared.myGradeHigher": "You're {d} grade(s) higher 😎",
+      "shared.friendGradeHigher": "Your friend is {d} grade(s) higher 🔥",
+      "js.errAgeGroup": "Please select your age group.",
+      "js.errSalary": "Please enter your pre-tax income.",
+      "js.errWorth": "Please enter your net worth (enter 0 if none).",
+      "js.errSalaryRange": "Income must be between $0 and $10,000,000.",
+      "js.errSalaryRangeEn": "Income must be between $0 and $10,000,000.",
+      "js.errWorthRange": "Net worth must be between -$1,000,000 and $100,000,000.",
+      "js.errCheck": "Please check your inputs.",
+      "js.errGender": "Please select groom or bride.",
+      "js.errAge": "Age must be between 20 and 69.",
+      "js.errRange2": "Please check your income and net worth range.",
+      "js.errHeight": "Height must be between 140 and 210 cm.",
+      "js.errHousing": "Please select your housing.",
+      "js.errJob": "Please select your career/stability.",
+      "js.toastPngOk": "PNG result card saved!",
+      "js.toastPngFail": "Couldn't save the PNG",
+      "js.toastCopyOk": "Share link copied!",
+      "js.toastCopyFail": "Copy failed",
+      "js.copyFailLong": "Copy failed. Please long-press the address to copy it.",
+      "js.statsAdded": "Your result was just added to the anonymous stats.",
+      "js.statsPending": "The stats update will retry shortly. Your result is fine.",
+      "js.shareNote": "Link copied · only your tier/grade summary, no personal inputs",
+      "js.placeholderAnnual": "e.g., 65000",
+      "js.placeholderMonthly": "e.g., 5500",
+      "card.wealthKicker": "Income & Net Worth — 10 Tiers",
+      "card.tierLine": "Tier {tier} of 10 · Top {top} for your age",
+      "card.income": "Pre-tax income",
+      "card.wealth": "Net worth",
+      "card.combined": "Overall rank",
+      "card.topPrefix": "Top {top}",
+      "card.sourceNote": "Income: US Census CPS ASEC 2025 · Net worth: Federal Reserve SCF 2022 · For reference",
+      "card.marriageKickerGroom": "Marriage Market Grade — Groom",
+      "card.marriageKickerBride": "Marriage Market Grade — Bride",
+      "card.marriageLine": "Grade {g} · {total} pts",
+      "card.strengths": "Top 2 strengths: {list}",
+      "card.marriageNote": "Just for fun & self-check · Finances · Housing · Age & Stability · Lifestyle",
+      "a11y.mainNav": "Main menu",
+      "a11y.footerNav": "Site links",
+      "a11y.modeToggle": "Annual or monthly input",
+      "a11y.resultWealth": "Income & Net Worth 10-tier result",
+      "a11y.resultMarriage": "Marriage market grade result",
+      "wr.badgePlaceholder": "Tier 7 of 10",
+      "wr.namePlaceholder": "Emerald Tier",
+      "mr.badgePlaceholder": "Grade 7 of 10",
+      "mr.totalPlaceholder": "70 pts"
+    }
+  }
+}

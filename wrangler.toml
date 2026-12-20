@@ -1,0 +1,9 @@
+name = "grade-check"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+# Cloudflare D1 바인딩 — 실제 database_id는 Cloudflare에서 grade-check-db 생성 후 교체한다.
+[[d1_databases]]
+binding = "DB"
+database_name = "grade-check-db"
+database_id = "00000000-0000-0000-0000-000000000000"
