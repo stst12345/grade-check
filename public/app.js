@@ -450,7 +450,8 @@
     marriageResult: null,
     shared: null,
     sharedCode: null,
-    submitting: false
+    submitting: false,
+    pendingSubmit: null
   };
 
   var STORE_KEY = 'grade_my_v1';
@@ -797,15 +798,25 @@
   // ───────────────────────── 익명 통계 제출 (입력값 전송 없음) ─────────────────────────
 
   function submitResult(tab, tier, ageGroup) {
-    if (state.submitting) return;
+    if (state.submitting) {
+      state.pendingSubmit = { tab: tab, tier: tier, ageGroup: ageGroup };
+      return;
+    }
     state.submitting = true;
+    var finish = function () {
+      state.submitting = false;
+      if (state.pendingSubmit) {
+        var next = state.pendingSubmit;
+        state.pendingSubmit = null;
+        submitResult(next.tab, next.tier, next.ageGroup);
+      }
+    };
     fetch('/api/submit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ tab: tab, tier: tier, ageGroup: ageGroup, website: '' })
     }).then(function (r) { return r.json().catch(function () { return null; }); })
       .then(function (j) {
-        state.submitting = false;
         if (j && j.ok && j.stats) {
           state.stats = normalizeStats(j.stats);
           state.statsLive = true;
@@ -816,14 +827,15 @@
         renderDistIfVisible();
         var note = $(tab === 'wealth' ? '#wealth-result .result-stats-note' : '#marriage-result .result-stats-note');
         if (note) note.textContent = (j && j.ok) ? t('js.statsAdded') : t('js.statsPending');
+        finish();
       })
       .catch(function () {
-        state.submitting = false;
         state.statsError = true;
         setStatsNote();
         renderDistIfVisible();
         var note = $(tab === 'wealth' ? '#wealth-result .result-stats-note' : '#marriage-result .result-stats-note');
         if (note) note.textContent = t('dist.fallback');
+        finish();
       });
   }
 
