@@ -6,4 +6,4 @@ pages_build_output_dir = "public"
 [[d1_databases]]
 binding = "DB"
 database_name = "grade-check-db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "54b3c34d-9c35-468f-80fe-0b9342f9de89"
